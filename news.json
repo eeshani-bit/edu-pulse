@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:39:20.169087+00:00",
+ "updated": "2026-12-31T06:12:21.363447+00:00",
  "categories": [
   "Rankings",
   "Pedagogy",
@@ -15,15 +15,282 @@
  ],
  "items": [
   {
+   "id": "55abdbaf19553f71",
+   "title": "Indian students planning to study abroad in 2027: Important visa updates for the UK, Canada, Australia and New Zealand",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQem1OWWNBTTJJcVhVQzRyaG1TOEcwcFVRTUE5LUV1cHhuRGhRRl90TzJsU2NWQnMwVXZoamNmZFB5dnItVHpuUjJlTlBHOWR1MTN6VmVrSVpVSU0taFVqRVBOcmlEdkFyalQyZUFCcHNCWGxHZVdBTUZIN21ydjFIQVdVQ2tKcTl1cHVjRUM3anI0S3pqczNseDFRWEc5d3hpcFFuZGtSMWZHR1RFdFRfUDVMRFR6Sk4ybHcwQ3NwSzR4N1dpZDdkNmJCZTlEZUdhMUo3YTF3eWM5Wll4M21GcGVGMF9QMFFKR1NtWkRLV1hWN3dRazZpZE5mRWQ?oc=5",
+   "source": "India Today",
+   "region": "India",
+   "published": "2026-12-31T05:51:17+00:00",
+   "summary": "",
+   "topics": [
+    "Study abroad"
+   ]
+  },
+  {
+   "id": "b2530b9043e29f55",
+   "title": "Meet Dr Tina Bharani, who went from a humble upbringing in northern India to the University of Minnesota, where she won a $25,000 ASPEN grant for kidney transplant research that could reshape patient care",
+   "url": "https://timesofindia.indiatimes.com/education/news/meet-dr-tina-bharani-who-went-from-a-humble-upbringing-in-northern-india-to-the-university-of-minnesota-where-she-won-a-25000-aspen-grant-for-kidney-transplant-research-that-could-reshape-patient-care/articleshow/137188862.cms",
+   "source": "Times of India: Education",
+   "region": "India",
+   "published": "2026-12-31T05:41:00+00:00",
+   "summary": "Dr Tina Bharani, assistant professor of surgery at the University of Minnesota, has received a $25,000 ASPEN Rhoads Research Foundation grant to study how micronutrient deficiencies affect kidney transplant recovery. Her research will examine 13 essential vitamins and minerals, including zinc,...",
+   "topics": [
+    "Pricing & funding",
+    "Research"
+   ]
+  },
+  {
    "id": "9c5654cf66a88d53",
    "title": "UK reduces post-study work visa for Ghanaian graduates from 2 years to 18 months",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR3R6RGxob1AwTHU3Rk9LOWF6XzFzWmdrc2ZtVnYtOTJKRjFYUHBlaUFQTmd3bU54di1WcTlONzlzbEtsNW5YUXFlMmFaUHlMSU9YWVFiZkVJdl9uVXhPMXFJVE52SDY0eDI1cVZpVEVSTGpjS3FzUWtJaG9LTFpLNUtIVHFtOUNaSUUwWUVuSkJ5WXo4Q3owc2JsRzg3U3V4ek1oMEhjbDJjQQ?oc=5",
    "source": "Pulse Ghana",
    "region": "Global",
-   "published": "2026-12-30T22:40:36+00:00",
+   "published": "2026-12-31T04:40:36+00:00",
    "summary": "",
    "topics": [
     "Study abroad"
+   ]
+  },
+  {
+   "id": "ff86f23f286b66c0",
+   "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+   "url": "https://economictimes.indiatimes.com/tech/technology/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law/articleshow/137187877.cms",
+   "source": "ET Education",
+   "region": "India",
+   "published": "2026-12-31T04:21:47+00:00",
+   "summary": "US District Judge Edward Davila in San Jose, California, said the social media companies were unlikely to show that the law violated the US Constitution's First Amendment free speech protections and Section 230 of the federal Communications Decency ​Act, which broadly shields online platforms...",
+   "topics": [
+    "General"
+   ]
+  },
+  {
+   "id": "3d4cb1d773aa2e37",
+   "title": "NCERT Class 10 social science textbook covers Operation Sindoor, cyberattacks and India's economic position and women's role in defence",
+   "url": "https://timesofindia.indiatimes.com/education/news/ncert-class-10-social-science-textbook-covers-operation-sindoor-cyberattacks-and-indias-economic-position-and-womens-role-in-defence/articleshow/137187698.cms",
+   "source": "Times of India: Education",
+   "region": "India",
+   "published": "2026-12-31T04:14:54+00:00",
+   "summary": "NCERT's new Class 10 social science textbook, Understanding Society: India and Beyond, introduces topics including Operation Sindoor, cyberattacks, national sovereignty, Naxalism and India's defence capabilities. The economics chapter places India sixth among the world's largest economies,...",
+   "topics": [
+    "General"
+   ]
+  },
+  {
+   "id": "e84b366da66b1c02",
+   "title": "JNU hostel murder: Accused allegedly struck roommate with dumbbells",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUmZlRHhVZUYwci11ZXJNTkRNQUVBWXFMX0hWV1N1eXdoQm9EUUxqZjVuZWE0UlQwNWN1bGMzMmN5RUJYMm0tVUtWTEp4UFMtcXhIU0Y3Wk9wSXFWMnRIUTlTUjYyV1NMaHM0SGxmMkJNVEttcFczc2xJcmI2RkdZUldPU1pDWm9ETFI0TnBxVdIBlAFBVV95cUxPNi1jRWMzMDQ5WnNLLUxiaWNCeDVZbXFsRFVxQnRRZExkejhULUI4YUhsel8xTFA2dTAtUk0yNUVxTzhjaXpGbmIzbXFFaWFFVzRvOVFFS1dDZEYxM0g5QTZQdVZGV2FvM2MxNjliYm5aZUU5ZlpBa194aVJ1NDBUdnF4VnNlSWdUSWs5VHdDT3ExWEFs?oc=5",
+   "source": "The Week",
+   "region": "India",
+   "published": "2026-12-31T04:10:04+00:00",
+   "summary": "",
+   "topics": [
+    "General"
+   ]
+  },
+  {
+   "id": "8008521b7ae157fa",
+   "title": "The ‘AI and Future of Work’ Series — How the University is preparing students for what is next",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdGFyR2EwcXM5VHM0a2lONU91QUk3MkMwUGtRdlRqRFFxcjk1bjJVWXdzdi1IZzdTekxFS1FfSkZxTE45d3JjdWJzb2RDWmE3NWxVRnJBSy0wTTdtdnZwTE9LY0hiRHZKNjU1dk5sR3RoM25vcXdvdDV3Zks3bW1vNzFiTXRGbW5oVy00OGY5TWtNSE0wbERseFBKeTY3VTN3VDBPZFNKM3BVc2ljSTdoVG5MS3loeEZ1dVcybm5WeHd1MzFzMDduZEo4SFZZSVJQeXc?oc=5",
+   "source": "The Cavalier Daily",
+   "region": "Global",
+   "published": "2026-12-31T04:07:10+00:00",
+   "summary": "",
+   "topics": [
+    "Innovation & edtech"
+   ]
+  },
+  {
+   "id": "f29cf2432463d1a8",
+   "title": "UP PET Result 2026 declared at upsssc.gov.in; check scorecard download link, statistics and next steps",
+   "url": "https://timesofindia.indiatimes.com/education/news/up-pet-result-2026-declared-at-upsssc-gov-in-check-scorecard-download-link-statistics-and-next-steps/articleshow/137187052.cms",
+   "source": "Times of India: Education",
+   "region": "India",
+   "published": "2026-12-31T03:28:21+00:00",
+   "summary": "UP PET Result 2026: The Uttar Pradesh Subordinate Services Selection Commission has declared the UP PET 2026 result on December 30. Candidates can download their scorecards from the official website using their registration details. More than 24.44 lakh candidates appeared for the examination...",
+   "topics": [
+    "General"
+   ]
+  },
+  {
+   "id": "91ce9ad398f4121a",
+   "title": "University of Education, Vietnam National University, Hanoi announces expected enrollment plan for 2027",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbWt5clgwNGZOODhsUlJxOHlfdEF3TnlTUU1fV2xwVmZQbHhZVUl5NVFzLTRMRFBQSlhzbHpGVHE0Q0hsVWx4S0tsSHY1T1picC1yZ0xhdnNqd1dtSm5NWlZ0YnhPQ2ZiMXlDWXpjV0YxeDNqZk01WGY5bkgxX1RXd24zYWhydjVubEwwbnllbm1mMXhCTnN5OXVLdGtNNUJPdjZNSGZBMS04Y1lGV05sUm1VVVJaTVRwdXhOZmc3czhnWl9uYjAwS1E0cVBhVk0?oc=5",
+   "source": "Laodong.vn",
+   "region": "Global",
+   "published": "2026-12-31T03:05:48+00:00",
+   "summary": "",
+   "topics": [
+    "General"
+   ]
+  },
+  {
+   "id": "ad5ddfada24127dc",
+   "title": "Building Services Engineering MSc 12 months Postgraduate Programme By Coventry University",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcy11b3JxWDVJTjhwOU9GWlZCT09SWFpFZ1JWakpfMUhLUGVDNEZLU05hNXpIRU8zSm9rT1lTb1ZwbUdYQ0plakUyWEplZ2ZNU0ctejJseWtCM0RkVHdnT3hCbEk5akVvSXZXSWJQV2c5ZDMxVzZGR1U2ZDQ4bm12YTNnVEhYZmw4T0hJcmluRXI2OVhOUlNYQmVwQXllbWZwZUhZTWtYanBPZ2M?oc=5",
+   "source": "Top Universities",
+   "region": "Global",
+   "published": "2026-12-31T02:57:08+00:00",
+   "summary": "",
+   "topics": [
+    "Programmes"
+   ]
+  },
+  {
+   "id": "b05fcfdf2703e525",
+   "title": "PSEB announces Punjab Board Class 8, 10 and 12 exam dates for 2027; check timetable and instructions",
+   "url": "https://timesofindia.indiatimes.com/education/news/pseb-punjab-board-class-8-exams-from-march-5-practical-assessments-to-begin-in-january-2027-check-complete-schedule/articleshow/137186442.cms",
+   "source": "Times of India: Education",
+   "region": "India",
+   "published": "2026-12-31T02:55:52+00:00",
+   "summary": "Punjab Board exam timetable 2027: The Punjab School Education Board has announced the 2027 examination schedule for Classes 8, 10 and 12, including Open School candidates. Examinations will begin on March 5, 2027, with Class 8 papers continuing until March 18. Class 10 examinations will conclude...",
+   "topics": [
+    "Pedagogy"
+   ]
+  },
+  {
+   "id": "3f801fcc1e0263af",
+   "title": "Noida schools up to Class 8 closed for one week amid intense cold wave and dense fog",
+   "url": "https://timesofindia.indiatimes.com/education/news/noida-schools-up-to-class-8-closed-for-one-week-amid-intense-cold-wave-and-dense-fog/articleshow/137186170.cms",
+   "source": "Times of India: Education",
+   "region": "India",
+   "published": "2026-12-31T02:35:03+00:00",
+   "summary": "Noida school closure: The Gautam Buddh Nagar administration has announced a one-week winter vacation for unaided schools from Pre-Primary to Class 8 amid intense cold wave conditions. The order, issued by District Basic Education Officer Dr Dolly Sikarwar on December 30, 2026, directs schools to...",
+   "topics": [
+    "General"
+   ]
+  },
+  {
+   "id": "6b9caba58ef5f8e8",
+   "title": "JEE Main 2027 city intimation slip released for Session 1; check direct link, exam dates and download steps",
+   "url": "https://timesofindia.indiatimes.com/education/news/jee-main-2027-city-intimation-slip-released-for-session-1-check-direct-link-exam-dates-and-download-steps/articleshow/137186005.cms",
+   "source": "Times of India: Education",
+   "region": "India",
+   "published": "2026-12-31T02:23:20+00:00",
+   "summary": "JEE Main city slip 2026: The National Testing Agency has released the JEE Main 2027 Session 1 advance examination city intimation slip on its official website. Candidates can download the document using their application number and password. Paper 1 for BE and BTech applicants will be conducted...",
+   "topics": [
+    "Programmes"
+   ]
+  },
+  {
+   "id": "a93eff78142981c7",
+   "title": "No NIRF ban for 2026 over retractions | India News",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbTNtSFEyNmZSVzlqSFBNcGxVOFJjY3k5OEZFck9OYkhGcTMxUXZzYkFvV0ZsM1VzWC1HNC05WWQ3Wk9MbUI2alFqQkFVTE1aa1dNRkxWNEpqdTgzWWx6N2xSMnRRVk82b1FSQk1QUGQxbm1ySXBnRFo5ekZkSG04N2tWYUJnQWRpRUYzM0gzanpzVG53VjAxLW5Sc3I4VzdJblHSAacBQVVfeXFMTlFSYmJwZUZBV2Y5aXFxOHhvaTVBaXB6cl9qUXZyNXFaSTBLRkdEUy1zNktqNkh2eFpLb21WdE1iWWswdkRFTjVibXJiLUFKY01tVFpCOUpfdXlGUVFjeDBxUHUwYmIweFpUQUJyeFBlM0lzdVNBNC1nbVpseDhnTml6MVhMc2NaVnZUb1dmWWJDbjd0NU81eUFlV3NVcHdfRFQ4bW9HNms?oc=5",
+   "source": "Hindustan Times",
+   "region": "India",
+   "published": "2026-12-31T02:17:00+00:00",
+   "summary": "",
+   "topics": [
+    "Rankings"
+   ]
+  },
+  {
+   "id": "ad17f3a1960b8656",
+   "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/articleshow/137185901.cms",
+   "source": "ET Education",
+   "region": "India",
+   "published": "2026-12-31T02:09:00+00:00",
+   "summary": "On Tuesday, Alphabet unit Google said in a blog post that an attacker on December 24 and 25 stole software code from two of Google's recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Experts said this was the first disclosed theft of AI technology from a major Silicon Valley firm.",
+   "topics": [
+    "Innovation & edtech"
+   ]
+  },
+  {
+   "id": "2c0b1f899b448245",
+   "title": "Elon Musk downplays use of Anthropic's AI to train Grok",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/articleshow/137185785.cms",
+   "source": "ET Education",
+   "region": "India",
+   "published": "2026-12-31T01:53:22+00:00",
+   "summary": "\"Some microscopic number of Anthropic coding examples is irrelevant,\" compared with the roughly 130 trillion tokens that are used to train Grok, the SpaceX and Tesla CEO wrote on X, referring to a unit of measuring data in AI.",
+   "topics": [
+    "Innovation & edtech"
+   ]
+  },
+  {
+   "id": "0d651c25059f1ed6",
+   "title": "NZ university rankings slide as Auckland falls to 168th",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWE0tSEdWNnhVTC16QjJGTWQwemx2Z0E2V2xTb2JmM1pLeWJwV0hyenp3c0ZzSmJacDctRkNVbTZIVk5xakE1WGh0d1djX0RxVllOWGM5RHJDbThMR1ZqYjFJUllnZzNvb2pYMU1kbFdKQ2V5WTJLcG1nZFJ6VUk5S2NLN25qX1dzNmpZ?oc=5",
+   "source": "B2B News",
+   "region": "Global",
+   "published": "2026-12-31T01:44:02+00:00",
+   "summary": "",
+   "topics": [
+    "Rankings"
+   ]
+  },
+  {
+   "id": "fcb7686c5327fd58",
+   "title": "TCU was right to eliminate gender studies, but not for the reason you think",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOalUtWWtSOHJhaE53WnJlVmU2YkQ1RWIxSFROUE9CQWZtSFZSeUxzSE5YdjZMY0hDYm5nVG1LaUNRZlpvRTVJbEVJLTFYZE1CQTJfMkVnd1hRalhTb3BaQWtqOE0tVC0tX0lLMUtaak1UOW5TZUw4bmc2cGtvdExpRkVFZlpCOUt5TEpNN1ZYZGhNbC01ZGYwLUZVWmNPTjZaZS1SQVFQUV9MUG1sTWN0bFRqVnV6MzJOYUdPbNIBwgFBVV95cUxOdmliekdLNFFUYjBWR2dlS3FjZnZiRXBXWDByS3NjWE5vSHh2ZHQxWjdtN2pUOTdNUDlYMDlSR1lGTjZncnliWjR5NXVDX2tpTDBRNy1ac0w5bHNwX2tNTG5mNnlySEt3VUdSUlNBNm9TaTR0YUl4RnVtOXN6enFtVVZmR1RkaWFZWEo0M1pXelc3SmJ2Q2RtbkNXZkdUd3h1dkM3R1l1UlRlWkh1QlRUN2JEWXRUU3BlVTBzaFJlbXN1Zw?oc=5",
+   "source": "The Korea Times",
+   "region": "Global",
+   "published": "2026-12-31T01:30:04+00:00",
+   "summary": "",
+   "topics": [
+    "General"
+   ]
+  },
+  {
+   "id": "34c00c70ec1c185a",
+   "title": "School Education Outlook 2027: AI literacy, teacher preparedness and affordability to shape India's classroo..",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNUGV2dHdZaUZ3eGlqbXVJcE9ERXFNVGNQdkZnZkd3LTNKNU9XeklrcWs3YWhJNm45azl2OG9XbkVaMmotRHp5NmFkTmlxNzF1Wk5yMEZLYUdaWXZCUWdTclZBbVRtNExmNERIU3Q4VE9zWnZFMURwTURleTgyaTFyZWh0UlIyNkNWN2xMdm5HMUY1TW1nVllvYTBqMExuSk9UVzlfV2x6NDYtRy1nazFoVTVSNy00ak1RNEFsZjg4SHVJdFpoLUJCMV9jcTZHMnlYTWFpZkloYWtHYjZEOWs2OWRqZ1p3c3E1aGV6V1hlbGQ0Y0EtN0ZNazJSb1UzZW0tNEdtODZhVEJNWUxKZWdzZXJUNVnSAZoCQVVfeXFMUHotNy15cGNvU2dTUWl3dlV5UzNyNXc3aTRmYWRNUFJlZ2tYNkRGQ0x0UmFicnMzMnJSZm1wZ3YxekEtb1dDS1N3dVNTbHkydmdZbUZqOTNNNmJMSU1OQmRZZDdkSDJ5SC0zaVpBN2loYXRvZWhFamd3MEo3RXJSdTFIRGxuNjk0OS1pVkJMWVdyVGJMYzVvVkRrVFNjcE52MzEyd0dOLTRCQkFJajhpZThLQjN0M0JiUnNFZmNqZGE5M3hKc1k2MV9oMnBMQzlOQ2c5MzctQVJQWmJXMHpobWlGbTdnSnNvSmVGeDg5eGFrcUtuSGJrZFFaMmRrTTd1VHhueHpQNndHRzlxTmd0UDBFbXN6UTBFaFh3?oc=5",
+   "source": "ET Education",
+   "region": "India",
+   "published": "2026-12-31T01:07:30+00:00",
+   "summary": "",
+   "topics": [
+    "Pedagogy",
+    "Pricing & funding",
+    "Innovation & edtech"
+   ]
+  },
+  {
+   "id": "ae21cb9b8b0c79eb",
+   "title": "GIFT City to get fourth foreign university campus",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV25MUkNtN2g0VW1OV2ZkZXNUWmdLc3JzNU5Fa25WRmMzcEJvX3RtY3dJN3lVd2JoZ3oySDhJZjRaU1hsZFl3bnF5b0dHaW4xNHRLYUJJcEdieDM0dXF0ZFpSLWtPclJpVVBOYnVkZE9URGNLejYyVmVvVFp1T3QtcDg4REd5SjR4ZHFudE5wVEtubDRHbWJ5QlZKbw?oc=5",
+   "source": "Ahmedabad Mirror",
+   "region": "India",
+   "published": "2026-12-31T00:44:50+00:00",
+   "summary": "",
+   "topics": [
+    "Study abroad"
+   ]
+  },
+  {
+   "id": "f4b93a78dbca4c61",
+   "title": "University Rankings - TopUniversities",
+   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxObnkzRkhSaGkyYlp3M1FtcDhsMTNqV2kzeXJMV1ZLTzlqTDc3X212a05zWC15YWNyOF82eUt6aVlUZ2RKUXpFUHNVSnN1N1Fud2dIanNmUnN0TWUzVUJjY3dUbWtDREVTSTdqUWxYWXdkb0dqWTVLajVNYTdTejlZMlVxal9oUkxQZmVrVGgxa2F3Q3o0UHdOZlhXS1BzR1pYTDhSNUVSSWtpRHk5MEQ2bGdwcjFUMnJmYXhZWFU0cGRPNFZrU003WTdvQzVYLUM0ZzJOdUZNWGpLR0loNkZITUN0aWhxR0RMeEZEZVNMRDExSzZFaEV1a2ZpbmdkRDNCamh0ZDgyMVRFNndXVnIyYnRhRVY0RHRKSzk4UGVVUnQ2aTlocGFVUUF2R2JFRlE5Q3BTdFl3S2ZkRWR3?oc=5",
+   "source": "Top Universities",
+   "region": "Global",
+   "published": "2026-12-30T23:27:01+00:00",
+   "summary": "",
+   "topics": [
+    "Rankings"
+   ]
+  },
+  {
+   "id": "cd8c4973e59bd79e",
+   "title": "JEE Mains City Intimation Slip 2027 Link Live: Jeemain.nta.nic.in Session 1 City Allotment",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa1FRWTJJalZyblRQWTRDSXlMRktBenFyYmJYZmlFVmtZSk14Y0dSNGs2bGtyNlVtWXJiVXFKNzljY1dhUzd4VWloM0dRNnQwc0lYRWx3WHdkTWh3WU1GR1gwS0V4UW9MQmtWcXB6NXNKT1hhRGgwS19oejU4XzBmbENlNjJxdlBGa1JibFREd2tPYmk4ZDNSajR5bDB1aFZNQlZFZ1c0YS0?oc=5",
+   "source": "Careers360",
+   "region": "India",
+   "published": "2026-12-30T23:21:57+00:00",
+   "summary": "",
+   "topics": [
+    "Programmes"
+   ]
+  },
+  {
+   "id": "247c89ccb5c10412",
+   "title": "MSc Management (Elite Sports Management) Postgraduate Programme By Warwick Business School",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOEE0dGdldmtFVHc0Ty1UT3d3R2ZneHJ3VjFrN2Q3R2RoQnN4N0d0aFRzR3lmNTA0aHN1NVZxb3hlWVE1c1VxTFNvQW9vZ0FQYm5pRUdOanRpSXE2Q3VIeURyZm5Xb0FRZFd6UThNajJoN3ZCZExHeFV6RER3S2lJaHR4YUtpLU1RSzNaUVp0UC1Yc0JRZVVfRzRnM3V5MUNCejdydkxmYUNlejVaajlfeHEyMWVLcmFTRk1OZEdUU0dGNmtOcFdvanJPZW9BYnJ2?oc=5",
+   "source": "Top Universities",
+   "region": "Global",
+   "published": "2026-12-30T22:29:35+00:00",
+   "summary": "",
+   "topics": [
+    "Programmes"
    ]
   },
   {
@@ -36,18 +303,6 @@
    "summary": "",
    "topics": [
     "Programmes"
-   ]
-  },
-  {
-   "id": "8ed0fa12acb49334",
-   "title": "University Rankings - TopUniversities",
-   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPUS1kajZRYmFXMVlNVzQxTVFIOEpFeEUzY0hhZUR2RUxmR3FScnhhOVBvTE1DSWlIVlZwTEEzUzhuaGJnaERCemEydEVXOHVHaG1POWd4NWYwUWZaTFhiSlI1RWNmeGpRM0NmWUhON1g5RlAzekZUcVFueVRoM0gzcUNRM1dtekRDd1FkdmZqQ3U4S3hTQ1IzemVJaThyQ1o3dkNvb3M1cnU4aVJYQTNHOW5SQlNvMV94bTBSbGg5S0xhWjJaWFNzSkhkUlhhV05kOGNRSWhDWkVQYWNSU1JWTXVfb1RvMEhSSmhKaDJiLXhPa0JWYjBIamRKRmJYVE5mTk9rX1FOZG5zdTVPcWdxN2c3UjRhRGN3RjVZQkRsMzU4TjJjeThmQkdONmprYkJKY1ZaeHR5aWtmRHQt?oc=5",
-   "source": "Top Universities",
-   "region": "Global",
-   "published": "2026-12-30T20:01:28+00:00",
-   "summary": "",
-   "topics": [
-    "Rankings"
    ]
   },
   {
@@ -112,24 +367,24 @@
    ]
   },
   {
-   "id": "cd8c4973e59bd79e",
-   "title": "JEE Mains City Intimation Slip 2027 Link Live: Jeemain.nta.nic.in Session 1 City Allotment",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa1FRWTJJalZyblRQWTRDSXlMRktBenFyYmJYZmlFVmtZSk14Y0dSNGs2bGtyNlVtWXJiVXFKNzljY1dhUzd4VWloM0dRNnQwc0lYRWx3WHdkTWh3WU1GR1gwS0V4UW9MQmtWcXB6NXNKT1hhRGgwS19oejU4XzBmbENlNjJxdlBGa1JibFREd2tPYmk4ZDNSajR5bDB1aFZNQlZFZ1c0YS0?oc=5",
-   "source": "Careers360",
-   "region": "India",
-   "published": "2026-12-30T18:07:31+00:00",
-   "summary": "",
-   "topics": [
-    "Programmes"
-   ]
-  },
-  {
    "id": "53f51ffb2420b3c3",
    "title": "Photography jobs in Michigan",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3c1F5aldLVVpLV3JjbGRLYUYwVzEzWkdnOHVVTFFIa3lJWlBNMWc5dV9fVm1ud1pxbUVUYkxuZm82anJCZmxvR1hwemR5T0xtUHRqYV9KalNza01oanItX0prOA?oc=5",
    "source": "The Chronicle of Higher Education",
    "region": "Global",
    "published": "2026-12-30T17:12:36+00:00",
+   "summary": "",
+   "topics": [
+    "General"
+   ]
+  },
+  {
+   "id": "6b6d0ab7222f9647",
+   "title": "UPSSSC PET result 2026 declared at upsssc.gov.in",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOV1YteVRlRk9JaFlEdlNuTmJEcU01VmYzNlpSNWM3Rm9SaDd3d0R1RVAtU1k0dmlMVmtFWmhzWlZUamlfalczUDF2Qkd5azRORHBGd01WbTMxdzdJbzhaVWNwbHkwekh2Nklld2Q5SWNoVUJYdzctd3hlZzMtaGg0bm4teC1TVUNYRlZrZGFVZ293N0FIQWJWbzgyOXpZai1pNEtZZFlBSWc3TGNLN1diS0ctSk1KaU5STERQbE5XOTctdjRYUTRKN2RIMlNtemJSZlYydGlnc0zSAd4BQVVfeXFMT01SdHZxZlMxcEIxR2ZCaF9LZFdrb1VldWpkR21ndzRBTndEUHM3andaNy1YWU40WEltVEJyU2JzbXJQN2hUSy02ZUtJWURPdXREMkNWdnA3REtPTGxuS0kwbGE2T1JIeGtwY3FqSXY4NXlHMGNiY2J5T1VuQTFELXdjclhSamdWMUpiU3piU0VpNmxJMGg1dDNxa1ZHUnpmNmRYb05RQXJONXo3eVlLT1JKN1NDOFBuT1RxOUk2MERueGNYei1odzl5TjVLLWsyQ2xySzR1cm12OXZhbFVR?oc=5",
+   "source": "Careers360",
+   "region": "India",
+   "published": "2026-12-30T17:12:04+00:00",
    "summary": "",
    "topics": [
     "General"
@@ -271,6 +526,30 @@
    ]
   },
   {
+   "id": "1874e84e19930311",
+   "title": "JEE Main City Intimation Slip 2027 Download Link OUT: Get Here & What to Do If Link is Not Working",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMkNOWGtGY3p3UnlESEVLM3BmeExycFU2bDNqVDdaRHZuS1M2NllReG1PbkJZd1JKYWFHYklad1ZoNnVZbGZJQ2piLWcxZy1ReWMtLTZUcTdEa1BXa1NSdnIyQm5adER5ZmVSaVJJR0U4RFc0aWZNMnNSdzdWbElwQUxHZDYyRGx1THpYeThpTUliRnJrVjgwUjJGa0ZNSUxkNThnMlUzUnd5dHpEYW1acw?oc=5",
+   "source": "Shiksha.com",
+   "region": "India",
+   "published": "2026-12-30T15:14:24+00:00",
+   "summary": "",
+   "topics": [
+    "Programmes"
+   ]
+  },
+  {
+   "id": "a928fdc2b24ebde0",
+   "title": "Manipal University Jaipur Opens Admissions for Academic Session 2027–28, Invites Applications for UG and PG Programs Across Diverse Disciplines",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQa2NfNmhlcTRBSXEtUTNQejgxMFpPb3AwVG40blpjNjMwUUxXR0hQZWxxakNWbUJqUDRtV2JHN1J0NUhPYXJUbzRhR0Y1T0RFR2Zfc0JLSjJ1ZkFKc3g0enk0b3ZCajVJYVZsOExoX1hBZ05XMEJ6TXZ6Mk1Jb2pVaXlKNlVXYnU5Zk4yZzdFVHE2R1BVMWlwazNyR1RJeXJoaW4tczMyb2xqX0FmallFcXJnN0ZxMjE0ZmtzX25wcDk5TE42aUp4cFpHRnI3TWtPT0h4Vk9WdEdBTDVMWjZmZWN3ZUc1NmFPU3kwMTlLMUpISWc4OG1wYjE3TDcxVXY5cDNpWTlweWE5bzV4dHI1MWdqOV92YTA?oc=5",
+   "source": "Press Trust of India",
+   "region": "India",
+   "published": "2026-12-30T14:34:38+00:00",
+   "summary": "",
+   "topics": [
+    "Programmes"
+   ]
+  },
+  {
    "id": "60a5e314c12d602a",
    "title": "JEE Main 2027 Exam Date (OUT): NTA JEE Session 1 & 2 Schedule Released & Notification",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLVpMQlFSMjNfWVp0SUhpRk9TNXRxTnB6TkxTbFdlZW8wMmFoVFdkcEtpWEtpTlVzd1VHVHVScWI0dFM5TUZ1SkpvRUd2NERoNlBEWUtQbm85ODl6VVpMbnR3ZUFDV3g5QTlPUUtGNmd5LU1WZnhHbmhGQ3FuNTROWElQMU5ScDZ6R2c?oc=5",
@@ -304,6 +583,18 @@
    "summary": "The Trump administration continued to tighten restrictions on international students this year, finalising a four-year limit on student stays, proposing OPT fees of up to $100,000 and prioritising World Cup visas over F-1 interviews in peak visa season. Despite uncertainty across the sector,...",
    "topics": [
     "Study abroad"
+   ]
+  },
+  {
+   "id": "cb24bc355db69b09",
+   "title": "The crisis of trust in evaluation in the AI era",
+   "url": "https://www.thehindu.com/education/the-crisis-of-trust-in-evaluation-in-the-ai-era/article71868102.ece",
+   "source": "The Hindu: Education",
+   "region": "India",
+   "published": "2026-12-30T13:26:48+00:00",
+   "summary": "Generative AI is challenging conventional evaluation systems, exposing policy gaps in higher education and raising ethical questions about merit, academic integrity, fairness, and institutional accountability.",
+   "topics": [
+    "Innovation & edtech"
    ]
   },
   {
@@ -406,6 +697,18 @@
    ]
   },
   {
+   "id": "448b795854a50e4e",
+   "title": "PSEB 10th Datesheet 2027 Released; Punjab Board Class 10 Exam from March 19",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPY29rM0RPd0lPNl9zMmNESi1wWXpmaDZjcHdsdXlydUlPSElRcmZMNDJqbjVDWE9pRV9mNGdDRWpCdUN5WHFpalp4ZFFHRWx2ajEyLUhIRE8zMXFwQnZ0V0VLTnNnZVhHbEFYRnpKeThiY1VvQTNpaWhBTHBiU1RrU2dJZ2F1cWZ2MFZjb2tMOUdSeTdPVlVidDVMTGk4RkFHSHlxNGNQYzBZaXEtbGRhbW1ydTZFaUR0WkVJYklkNXkzZw?oc=5",
+   "source": "Shiksha.com",
+   "region": "India",
+   "published": "2026-12-30T12:25:43+00:00",
+   "summary": "",
+   "topics": [
+    "General"
+   ]
+  },
+  {
    "id": "5f57a71a9df7c82a",
    "title": "Indian OPT student on job hunt found dead in Texas apartment, fundraiser says he was 'navigating the chal",
    "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPUUwza3cxYWhjODRFdTdCSHAyOExyYl94VmNPTUs1WmljYkMydFdHTnMzVnE1bU5GNzc5ZXBmcHRoV1prQXhrb0RHem1Jb2JROHJnMjZBMEZiX3huajRzb3hzSzhUbXFCWUZ3amFiRjFHNjBGME9GOVFXR2NSU0RQbDZiTU80UWF4dXUxelZJcVNhLUlGeHA5cXpBeVdLQjNTZXhKVngwb1pvMEQ3UDYxS2FRei1hY2FsR2F2cEhBamQtUHhhdXJwSUR0VTJ2SWk0VGJqLXc0MFNreU5BTlY2emwyQXFZZXBnanRydXVvdUVEZmZOV3JiXzhzQXdWSHdSNGZjWGRINk5zNi1mOTNDSnFvSHowcURWN1llZHI2VzZ2VDU3WlRkam15NlNfSmZPYXAxb290UEpFSi0w0gHCAkFVX3lxTFBlQmlCS0R0cWtDNFE4b2hXQ0R2dHIzYnY5S2RUNzdpVDVPTlBsT0YtTkU4YW93SDBLMFhGQm80S09YVlBVNm8telJfbXVyTEJfTGRPMGg5aXBPM1NHeXFSZVk5eXIzdkMxZGRlVWVBRW5URHZFUTRSdmYtcUkzNG1vM2FiTDNmVF85aE9VTHB3WW8teWRGaHNpNk5MOVg4WlR5WmFpT2lTa1F4cGdURDZhWkNfM2pfeDFXNUdxS000NmRoYTdvVnU5S0RTSkVRS0MwMzJtMWF4dWRLOUdveHlCYVRxQjN4WF9nX1RNT09lcHpGRHR6djNMQWVUd2RQREtVUmVEQk5TX0JxRFVzeE9GMkpFU0s4NW5jTXE0ZXdQVzM3OXlZSDJHVHJkWktrVzh6b0xoZ0JmS3o4clduZmRDTHc?oc=5",
@@ -464,6 +767,18 @@
    "summary": "",
    "topics": [
     "Innovation & edtech"
+   ]
+  },
+  {
+   "id": "95c97c642e8b8d99",
+   "title": "He built Kerala's first indigenous car in 1966, nearly 17 years before the Maruti 800 arrived in India, meet KAB Menon, the Malayali mechanic who priced his Aravind Model 3 at just Rs 5,000 but never received a manufacturing licence",
+   "url": "https://timesofindia.indiatimes.com/education/news/meet-kunnath-ayyath-balakrishna-menon-the-malayali-mechanic-who-built-keralas-first-indigenous-automobile-the-aravind-model-3-in-1966-priced-it-at-rs-5000-and-crafted-a-vehicle-for-the-maharaja-of-travancore-nearly-17-years-before-maruti-800-arrived-in-india-but-never-received-a-manufacturing-licence-from-the-government/articleshow/137165932.cms",
+   "source": "Times of India: Education",
+   "region": "India",
+   "published": "2026-12-30T11:57:23+00:00",
+   "summary": "Seventeen years before the Maruti 800 arrived in India, Malayali mechanic Kunnath Ayyath Balakrishna Menon set out to build an affordable indigenous car priced at just Rs 5,000. In 1966, he developed the Aravind Model 3 in Thiruvananthapuram and applied for a licence under the government's Small...",
+   "topics": [
+    "Pricing & funding"
    ]
   },
   {
@@ -825,6 +1140,18 @@
    ]
   },
   {
+   "id": "560b04f532181d38",
+   "title": "Is JEE Main enough for dMAT exemption?",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kVS1qZE03SmlCQkIwZXFtVWVrNngzOEpZOUZGZEVzNHBWUGJlT3cwakJRQmEtVFlNZnNTOWFRbkQwU1BkRFlxTmxuQlNkbVp1RFRQNXVaYk1VS1pVX1d5bjFXaU5NcTNGdUgtSmdBOXRzQ0F3bWw3SXFpeW1HRFU?oc=5",
+   "source": "Shiksha Ask and Answer",
+   "region": "India",
+   "published": "2026-12-30T09:07:45+00:00",
+   "summary": "",
+   "topics": [
+    "Programmes"
+   ]
+  },
+  {
    "id": "a6290dd4d02577b9",
    "title": "MP Board Practical Exam Dates 2027 Out for Classes 10, 12; Exams from February 1 to March 19",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQTdwbVZDbG1leERUOGNoeHhtOENiRDdhSnBYUnpNMk51UUx0YjNMR0Z5ZUVHa3FCSHRrSW9DTDNkX0luUk1SYW42aWI2Um5SLVVnSVZpMDdkNU9BRWpaclN4WGFueDNweGJGeVZ4RGNiakkxaVN2OXAzeFZWMXlLNm01TUlwbUk2VFEtT3A5NnBaMjFtRFUtenkwMktqcE5Cd0kxVnRpMzgyTTNpd3pVUlAxdDBUNDBOaWRMNDk5SkN2UUhKYmp5WDg0MTVtYWc1S210d3dNbw?oc=5",
@@ -843,6 +1170,18 @@
    "source": "Indian Express: Education",
    "region": "India",
    "published": "2026-12-30T09:03:31+00:00",
+   "summary": "",
+   "topics": [
+    "General"
+   ]
+  },
+  {
+   "id": "8e647265f1fd179f",
+   "title": "PM Modi Pariksha Pe Charcha 2027 Registration: कौन, कब और कैसे भर सकता है PPC 2027 फ्री फॉर्म?",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM2kxWDVZVDFMNGJ3LWd0TV9nY2ZQVDNVRHhrZUlUeWdYVTVvZVdFOE1lOUc5RURWSk12WHJYOXZjVHl0bjgxOVAzNWxrTnppR09HVWR0YmFSNlZGUXY0aW9PQTRia3prZ2s0MDYzcnQyOHQ4cl9TNF9ZM1l6TmRfQ0FvWHBTU1g5RGtjRUtaNDlQcEYyampURXRmQkJMUGMzWWNJZGw1RlA3R1J5RTEyT0tNVUN1QmE1Y3VpWnNlMUJJemFNeGtCNmlwcw?oc=5",
+   "source": "Shiksha.com",
+   "region": "India",
+   "published": "2026-12-30T08:57:38+00:00",
    "summary": "",
    "topics": [
     "General"
@@ -1280,6 +1619,20 @@
    ]
   },
   {
+   "id": "fe07c4b15b26d5fa",
+   "title": "IIIT Surat, AICTE invite applications for free AI certificate course for engineering faculty",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUEhMRFVnaHdRVjJTYkM5RzVLbmQ3U2ZDNFJBamJYWTJfSW03OEgydE5PNzJNQ2JJQTBaRGVmN09tNHhkRTRhVkFiUEUxeU5SZ2g4Q1lUeW5zcDUyTnpEeUVEaEZkWkMyOGUxak1XTVVkcFgtUW1hcU9SaDljU0VIUmQ2X2Zxc2NGeWVTbFRaYmFvU25XZkNPcWZ1ZkVESENENlc5UUJ1cklEb0UzUTJxSzRoOTNwWDVRQ2JLVVVTM1RrcFJ2RmNlQkdUU2F3a0t3Y01LZjRna9IB3gFBVV95cUxOUHp6N0ozU21JN0FjbmtlMEhYcFQ0c0dab2hUUVQzVlNpRkM2Z0hidkE0eG56c181QmYxUUFFX2Frc3dYLXpJMEpNc0c5N0p1VGp1SEg2ckxvQkVKZVE0WkZvNXk1eFVaakhTdVpBTGpJWElOazRmVzAwNjBac1NXbzRxejRsVE9xV1A1cjBINGlCX0dqSk85MFlLR1EydFRLQWxPZWdnOWFZT05tTzlhOFRENW9DcmZ5d0tFNGhKalN6Nml1c29ubFhGNUUzODFZVzJDTldROEdLUzR0UEE?oc=5",
+   "source": "The Indian Express",
+   "region": "India",
+   "published": "2026-12-30T04:38:00+00:00",
+   "summary": "",
+   "topics": [
+    "Programmes",
+    "Innovation & edtech",
+    "Policy & regulation"
+   ]
+  },
+  {
    "id": "4c38ba5120f0e83d",
    "title": "Tripura Partners With IIT Madras, Google To Introduce AI In Schools",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLWE2Y2VwakU4TVMyTkRpX0YzdUgwZ0thMGVCanJvNDczT2VOcUhiWEVqd0dTQlR2eW5zYVVjZUJVd2xaV0pvQTBPbnVmUnFSZnpwX3lpTDlzRHIyVHVwNDREaC1NRnFlYlR1a0NOOFhYVUdrM3hGTzB3d2JjOEtDOWFLclJFdW1zRlhUbElabGxuY0NBcERoQlZoUkJMcTZTRUlJQl9vZ2lPN2s0N1E?oc=5",
@@ -1597,6 +1950,18 @@
    ]
   },
   {
+   "id": "8b56c3ab93ba88b4",
+   "title": "Pact with IISc to offer free skill training for women's varsity students in Karnataka",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYlVZZnpfWFRwNVRPck5zMVBtUnM3M3FPQkxkVGVYNEQ2LWtlSzNsM3lNVWU1V0EzRFU2UWxtZjFaNWRzWDY1a1ZzQjVUTFoxX2V5eDVuczhCRVFJdm16VFdhT25oeWF6bTVXckNIM3lFZWtyZ0VqdjdGTlJMNUFiMGYyVmJfUlBhUUpBNFJQU01rQVJDNm15cEtSWjRvdkFzU0lraHROQzJieDdsVUZ6SjVRRUpYYTVoUkwya2s4M1hscmZicEhUVjZNaWJTWXc5TFc0?oc=5",
+   "source": "Deccan Herald",
+   "region": "India",
+   "published": "2026-12-29T23:56:27+00:00",
+   "summary": "",
+   "topics": [
+    "General"
+   ]
+  },
+  {
    "id": "61deda40a2db7e3d",
    "title": "Creative Writing MA 12 months Postgraduate Programme By Coventry University",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd2lVTXNhYUFEWEJXb2YtbzFHMTVpeF94OGpTWl9pcE5qZmNhOUJOWFkyTHc4cmtyYkNCM1Jrb25HbHM4ZEJaMWlBeXdKRmR3dzFNMWlXVjltY3ZCRXA1XzhaNkN4RWFRVk1XSlh5SkFuUFdDdEREM0NPVXRmeWF6a3VQZHVwRUxMUVc0aUpfbWdtbElHTENGWQ?oc=5",
@@ -1848,6 +2213,18 @@
    "summary": "",
    "topics": [
     "Programmes"
+   ]
+  },
+  {
+   "id": "c9df876fcedd0622",
+   "title": "- Careers360",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE12Vm1JOG5uTFd5c3VRcVp6UUxXNFRfQ0pMUXFfSWJaVWU5X190ZkNtZDFCZkd5Uko1eE5fR2tPcFZ4VkpsRzFJ?oc=5",
+   "source": "Careers360",
+   "region": "India",
+   "published": "2026-12-29T18:08:33+00:00",
+   "summary": "",
+   "topics": [
+    "General"
    ]
   },
   {
@@ -2104,6 +2481,20 @@
    ]
   },
   {
+   "id": "c92c57a96ffa3867",
+   "title": "IIIT Surat, AICTE announce free postgraduate AI certificate course for engineering faculty",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYXZZVjU1OTE0ZDZiWW83UWRVa3JWTWtNNlJnZUZueGR4S2hPN0twbEQxUEs4bmN2WHotRVJneWljUnhyOXptUV84elpSX3loUnE3RDVlYk02Y3F3NjZESzNWb3pZZi16S2Y3dzdwNkh6eENKaUsyZEppdEVIVDhwbHZDQlppaHp0MFZBNVhzQVYycHJtR0l6MHFzeWYtV2ZsRWJDU0kzM0wwZWZKNVRiTkZySWVROWt3OVhjUnVMT24xX0IwTTRnRXA5c1JTQzdtUzdhQmRhQmxYZnBISWg3MVFUQTFPSHE0Z092ZUxMczhxUdIB9wFBVV95cUxPckgzYWlMbjBLT05xUmRuWlpzVW9mQndzcFpkQ2RQcW1YbFZ0TUhJVEU2TE9sc1FIX3R2RkxXRHBKX2paRkxyQUdGdmVGQmU4WHV5OW5iejlYb0lVMk5YTGZaMGVsZzduLXVZamxWRWhQdUFKYXpKQ3hSOTQ5U0JJYVp3SmF5Q0FWb2E3SmhncldtOFhCOXJGZG50TjRtSjFlejk4cUd0Y3FsenVRTkVqZjFEbTFpQVp5TTlnZ0dYWDF2NV84WFQ3d1VBZGpwdDF2OGlRV25WUGZwU0xRc1pSYkVYUG5xejBwellKcmxUYzNYNUxjckhv?oc=5",
+   "source": "ET Education",
+   "region": "India",
+   "published": "2026-12-29T14:56:07+00:00",
+   "summary": "",
+   "topics": [
+    "Programmes",
+    "Innovation & edtech",
+    "Policy & regulation"
+   ]
+  },
+  {
    "id": "665a6b10de235205",
    "title": "NEET PG 2026 Round 3 Counselling: Top 30 MD/MS Colleges With Most Blocked Seats",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSXd4TWU4YndmSXdEMWlNSExyUE8wQ1kydWsyUUFMSVVFd2s2X0dsVHZFckhDdVh6S0tndExMOHNDZEdQZldCbGRkeVViX3VFNWtXa3Z4WUYxVEU5U21uWHkxMjVpOVU2TmdCUUZ4V01OTUxrSUd4b3lONEtYSU5LU2xYT3JjVlNDNDQ2VGdLV21PUnk2cDN1ZnBPMllZZVE2SFlXMw?oc=5",
@@ -2114,20 +2505,6 @@
    "topics": [
     "Mental health",
     "Programmes"
-   ]
-  },
-  {
-   "id": "c92c57a96ffa3867",
-   "title": "IIIT Surat, AICTE announce free postgraduate AI certificate course for engineering faculty",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYXZZVjU1OTE0ZDZiWW83UWRVa3JWTWtNNlJnZUZueGR4S2hPN0twbEQxUEs4bmN2WHotRVJneWljUnhyOXptUV84elpSX3loUnE3RDVlYk02Y3F3NjZESzNWb3pZZi16S2Y3dzdwNkh6eENKaUsyZEppdEVIVDhwbHZDQlppaHp0MFZBNVhzQVYycHJtR0l6MHFzeWYtV2ZsRWJDU0kzM0wwZWZKNVRiTkZySWVROWt3OVhjUnVMT24xX0IwTTRnRXA5c1JTQzdtUzdhQmRhQmxYZnBISWg3MVFUQTFPSHE0Z092ZUxMczhxUdIB9wFBVV95cUxPckgzYWlMbjBLT05xUmRuWlpzVW9mQndzcFpkQ2RQcW1YbFZ0TUhJVEU2TE9sc1FIX3R2RkxXRHBKX2paRkxyQUdGdmVGQmU4WHV5OW5iejlYb0lVMk5YTGZaMGVsZzduLXVZamxWRWhQdUFKYXpKQ3hSOTQ5U0JJYVp3SmF5Q0FWb2E3SmhncldtOFhCOXJGZG50TjRtSjFlejk4cUd0Y3FsenVRTkVqZjFEbTFpQVp5TTlnZ0dYWDF2NV84WFQ3d1VBZGpwdDF2OGlRV25WUGZwU0xRc1pSYkVYUG5xejBwellKcmxUYzNYNUxjckhv?oc=5",
-   "source": "ET Education",
-   "region": "India",
-   "published": "2026-12-29T14:48:45+00:00",
-   "summary": "",
-   "topics": [
-    "Programmes",
-    "Innovation & edtech",
-    "Policy & regulation"
    ]
   },
   {
@@ -2290,6 +2667,18 @@
    ]
   },
   {
+   "id": "4de7ded8785aad0e",
+   "title": "RSS-BJP Kanpur meet flags UGC row, SC/ST act misuse and voter anger",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTlpvR1NJOFM0LUR3eXBMX0V3REFxeWhqalp5cXBCOU5HcG9MamZiN3Y2X3NLRXlYeVp6cldhLUJHb290X19sREhwdWpYcHczUFhOcjVoWUZYWUJTM0x1RzdYcUZwNHZleTV5eXZfeGdySEtfOUxQM09jbGlzM3FGWWt1UnJ5VV9jMFoxcUlKX0p3ZkVubmJlTkZwbGNuVzZZUHhLTnFvSmV5c2t3dmg2MDRQSllITUE5eUxXdGE2R3V2VWlCZ1kwd0JXVdIB2AFBVV95cUxOTTduOHpuSHFxa0tTcFRYZThYWFJXaTgxUHJzeEhWX3FQZmFSSVZaNXdfNjlDelFmN0ktbGpKN2VzaV91Mkp6SWh6MnBva3lZZHlhYWVQcnZOZmVFTGtqZWYwQkFyOWRjOGUxYnZSa2daeWN0dWhoNVV2ZWZQQzNJRWVmM2ZiUDJ1aWJBZFlNcjNkRVJPSnRDd1AycVpHN0NwSC01M2VsMHZtdUZqWDAtZllkMFEwZjI4cE5BY243eUVuVlJzc1pvcVdydl9fZ0tGakx5LVZnOTg?oc=5",
+   "source": "The New Indian Express",
+   "region": "India",
+   "published": "2026-12-29T13:00:22+00:00",
+   "summary": "",
+   "topics": [
+    "Policy & regulation"
+   ]
+  },
+  {
    "id": "d97f885ceb08046a",
    "title": "Ahead of JEE Main, Adamas University Opens 2027 B.Tech Admissions in AI, Cyber Security and Robotics",
    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdTZqQ2JGcjdrR0ZCMEV1VW5BR1J4OFVGU0JqTW1pTjg2bF9JUi1vOUExYU1maHpwNFBrYzVhVXd1VVBpN0pwZEY5TDRCWW9TNzdLRkc2S3VhX3gxX0FEdGg0TkhhUzRGNHlOLUJUMTA4THhBcVRFNG91U01Tanc2VWRJa3RLQlZrOG9hb0RtYnJtYXJPcm0zNy1MS0U1bGNJeHhJcm85aHdybFRlRlBUQkFiZjV5Zk5IT1p2NWtIZVUweTZzTktsazlXUlhqcEdXbV9uWjNYRW03RzZ1X0JTMVp1U0MxZ2RMVmFZTWc4OFU0UVRqalR6M3puMnJCZ9IBgwJBVV95cUxNclE3aUVwWUFkakNoOU9ISW8xWV84dGxHbzlZU3B6V3lKaF9SeXN4d2FmbHdBbF9zSjFIYV9YYVZ1dkJ0OXVpT09VSjBWUW9RSUdiSGotQUZ3aUN5Y05TZktMTlVGUURrX0VGb3pETGJtWm54VnVoaEVrNFQxcVF3ZGZmcVdOenpFUC1uYXN4bDhvT1dqaDZCelBfQ2k2cHhoX2FQOXZscjZlbFFPaVUzaFdHZEJ4cG9Na3hoa1NPMnZmY1FkcFh0bGtiVWNxTGlNY0ZQNnhjUVZZSFhLdDFfNjV3el9QWjFIRkRURnB5cm44OFdCLUpDQ2JLeGgwOTE2YzJr?oc=5",
@@ -2300,6 +2689,18 @@
    "topics": [
     "Programmes",
     "Innovation & edtech"
+   ]
+  },
+  {
+   "id": "6f75f9bbeb409d78",
+   "title": "RRB ALP CBT 1 result 2026 declared; download zone-wise result pdf",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVzNwOTlzZDUwdFlzUTlqb0d3Y3Mta2NDc25TckZLNkpmb2hTRU9kLWF6eW1kN3NmQjJCQUR3WnA4U2ZFS2hTdk9jZVBaeDBDVkxNcF96MHgzOVpIZXA1V1FVSjlaTGZfWnNvWEJLT0trNm9HLXF0eU8xeWtWWjNNbHBXMWhCTWtzYXJ5QXhUQXZSOTFTcGxEanlFT1otWTFHSGpBZXViQTByc05j0gG6AUFVX3lxTE45S0FmLXpwdm92NWRPdUJNaU9vbzRudlJ1emJGeURKZzI4eWZyaTA3OVRXWFh1R211TnpDUlU5a2hRd1BnTXBFRjVkMXlaMkZtTjFZVVZCNFZwSW9vRE5qWlZTRHd3VU9XWXRRY2I4M0NnaDMwSFpIWGFLRGJUTlZFUlpJc09qc3NwRFFVVk5IQWtQZS1ta1gxV1o5aDN2ZTZMRjlrWVd4V2tMQjNqLTRQcl85Z0lZT1dvdw?oc=5",
+   "source": "EdexLive",
+   "region": "India",
+   "published": "2026-12-29T12:54:46+00:00",
+   "summary": "",
+   "topics": [
+    "General"
    ]
   },
   {
@@ -2449,6 +2850,19 @@
    ]
   },
   {
+   "id": "9bd1c468a63c5f6b",
+   "title": "JEE Main 2027 Percentile vs College: Expected Rank, Cutoff & Admission Chances",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zVVR3YjhLeDhXbm4zYTFyQy1STnFIVUVrRmk2RjRZOXVnUVA3NEgxMzB5QVZscElMRVBMSEU4NDFQV1NOaUdJWjlmeEhQal9teFJYbkpfd3FJQ0JoZnhtVkJuSG9LMXh6YVl0YlZhR2ZjYmxHeGI1amdWOXJSQ0k?oc=5",
+   "source": "Careers360",
+   "region": "India",
+   "published": "2026-12-29T12:01:00+00:00",
+   "summary": "",
+   "topics": [
+    "Programmes",
+    "Rankings"
+   ]
+  },
+  {
    "id": "d34d8526b0eb18e6",
    "title": "IIT Delhi Launches 3rd Batch of Certificate Programme in Digital VLSI Design; Apply by March 27",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSUJkRkNObTZJX2hWNVM5bDZaZ2ZYa0RFOHZQbzlMY2JSWEgxcmN5eDlMeWxyUlgxLU5Gc0F0MnlOS0JTMG5tdzhZZmNobjlOZ3VOU0I2WUR6bWpIbV9oN2dXVDc4T0FPaVJCSDY4VXZEQVdiRmZGWFg5eDQ1eHBYLXhCWXdlQUlBOGJXd0NEM3pTdUxMbE0wNHUwT0hLLWRHRThkeDZNY1dPYzRnLWt2UUFNanltSWpGbHYxV0JmUFE5RzhqMmt5UnN6cm5vUVlhbTVsRi11LWJqaU12TWl2R2thOA?oc=5",
@@ -2546,6 +2960,18 @@
     "Programmes",
     "Innovation & edtech",
     "Policy & regulation"
+   ]
+  },
+  {
+   "id": "763cd7ade34b5345",
+   "title": "Can I do a master's in Ireland for free?",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLVl2TTRLMGx4U29kOUh2cHNvTUYtaDRILWpVdFMzN3ZfSUd2WTRYdFM3NXFBMjZnc1E0clpCZURQR2tWd3I5Uk01eHJIQzZmdm1BR2RyWExYelN1ZjQ4bzJTZEQtSTdMaGxvUGFFbnJuM1JpRWJUTHVoUlU4S0JuakJ3?oc=5",
+   "source": "Shiksha Ask and Answer",
+   "region": "India",
+   "published": "2026-12-29T11:25:02+00:00",
+   "summary": "",
+   "topics": [
+    "General"
    ]
   },
   {
@@ -2914,6 +3340,18 @@
    ]
   },
   {
+   "id": "8c742dd5ce5a9005",
+   "title": "UGC NET December 2026 answer key objection window closes today, check steps to challenge",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcGdLVDVGaUNNYVpRQWdmdVBBT3U5RDNTRW1YQ216Z2wtVjk2MFRjQWRPdi1qNVdQUUtvZFlVSGxxLVV4TDlLUk9qMkIxWjVwSTBrUHdZVW95bXdzWk9RTHJxRUstOS15SFRUeWo5dHhRYWNFZk9LbUdrSDlhSU4wUGs4dXlnc3p4Qkt4ZWVja3AxYTNHbHUzcnpGWHNwdDRLVnlzS2FFNlBVVXJQMDdFbnUzamoteXJhWDlNQUt6bzRERWJFbWpxT1R2bG1hZllscllmeFJWT1BweUlyUC1USVZLRdIB6AFBVV95cUxNNXh1eFlTR1RyaFFfak9LZHZOTlkyaG15ZExLYl9Pc1JiNllsMzJ0OEZNNjJMRzU4ejZZOE4wWmhmQk1GLWFwUFZLWmt5MmRiaUpXZWNydGdVbTJRTXpoWFJZV0FWYmVTN0NqbFpqRm0zZkNRN0x5QnVscWd4b3p5QVJfWFkyRHZqWHpxX2F4aVYyNUhIUldtdVVEck5wUklpSGxGRTQwMHFZZXlpbW44Qy00T2EtME1TaWlBd1dxYWE1TkI2SU5BMFNzMnVGeG8ySkVDMlQ2dHpoVTZRWmtxNWJ6aU9hTkpZ?oc=5",
+   "source": "Education Times",
+   "region": "India",
+   "published": "2026-12-29T09:29:00+00:00",
+   "summary": "",
+   "topics": [
+    "Policy & regulation"
+   ]
+  },
+  {
    "id": "562d033b4964fa44",
    "title": "In a Himachal village, Prashant Bhushan’s school trains activists, while a neighbour dispels fear of Math",
    "url": "https://www.thehindu.com/education/in-a-himachal-village-prashant-bhushans-school-trains-activists-another-targets-fear-of-math/article71865313.ece",
@@ -3174,20 +3612,6 @@
    ]
   },
   {
-   "id": "0b1225614a558282",
-   "title": "IIIT Surat, AICTE invite applications for free AI certificate course for engineering faculty",
-   "url": "https://indianexpress.com/article/education/iiit-surat-aicte-pg-certificate-emerging-ai-agentic-ai-january-2027-qippg-aicte-gov-in-11025232/",
-   "source": "Indian Express: Education",
-   "region": "India",
-   "published": "2026-12-29T07:49:32+00:00",
-   "summary": "",
-   "topics": [
-    "Programmes",
-    "Innovation & edtech",
-    "Policy & regulation"
-   ]
-  },
-  {
    "id": "c425a08ba7254b9d",
    "title": "More schools training in Mathematics Pedagogy announce enrollment plan for 2027",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaWhqdTl2ZkpmTXRjdjNnQXVJVjhNTC1CVDBoeC1ia3AwN01la2ZzeDBLeGNydTVySWdHRjl4Z2IyNU9wUjl6ZUk5eG1qY0FnUklfWGN4QTE5dGhkam5PSXA2OUx1MktXWTNrLTNTQTF5Rno2OWFRVzhFU2lFTnVxRjJaMjVOSFZQSHJZVmpSdEVveFdvVmpmQ2pNYkc3U0l6RDV6LS1FY3VKNVE3RnhWeVZ3cGxaYzlP?oc=5",
@@ -3415,6 +3839,18 @@
    "summary": "",
    "topics": [
     "Pricing & funding"
+   ]
+  },
+  {
+   "id": "19c179a01c9df95a",
+   "title": "NEET UG 2027: Centre asks NTA to hold CBT proposal till Nandan Nilekani panel report",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUlVldjhGU21jTndNd0E3SXJPcm9hN0N3M0RUUVRxQ2Y4ZEdoblB3d3lqLWtFNTNIaWtrTmxKbnZDU252dDBQMk1IcmExU29UbkZkNlJnSE1lSlJOenhiZS0yNjZuaXBGbU0yc3VuRUlnU0pGY0toNWVJdUdmWUo2bEVtUEF6d3VFb1czVVBaS1RFTWxYLVNESkZ6ZXFNZTFyVXFFTE1kUHFmR3RCa2stTnJvLXZiRGhjTXgydDZ6ZHlsbS1lVE5RaWpn0gHPAUFVX3lxTFBqeXgxZ3lWOTlvdHRiczBqUi0xdUlNTXgwX1RzNlhSX2ZWOXpwZm92LUl2NVVwVGVneHFkVUVHTjlFc05hNFBTbE9JWUlERi16bkZ4TkdGRjJ1ZWpkWFRvd0lTaExoQi1uNER2azlOTEQ4TF9SUGtOaFloVFI1UlJrZVRNblhwd3IzVm0tbXFodEkxNDh5dUVJaDcxYkpsS2lvYXpaNFhKM29rbVhhSVBYVVh0dy14R3N2VVF4eG9KeDBuYUdrZnpRcXcxSVhadw?oc=5",
+   "source": "Careers360",
+   "region": "India",
+   "published": "2026-12-29T04:46:51+00:00",
+   "summary": "",
+   "topics": [
+    "Programmes"
    ]
   },
   {
@@ -4199,8 +4635,8 @@
    ]
   },
   {
-   "id": "ab536214447b382b",
-   "title": "India Names 13 Foreign University Campuses",
+   "id": "52de2cc43cfcae6e",
+   "title": "India lists 13 foreign university campuses in operation, a month after minister put number at around 21",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOU1EQ3FJeU1jWHZ0QmdseER6UzFjcExHOWZHUmREa2EyZDIyeXYyNk9FMl9DMUFnanVaS3pxMHB4elBpUUdIWDFqQk5obkVtOU1yR3FSanRCUnY4a3NaVUlmWnpsT1J5ei13LU9MbzcwZkJialdyeUVJRWdOcUFDRg?oc=5",
    "source": "CASRAI",
    "region": "India",
@@ -4211,8 +4647,8 @@
    ]
   },
   {
-   "id": "52de2cc43cfcae6e",
-   "title": "India lists 13 foreign university campuses in operation, a month after minister put number at around 21",
+   "id": "ab536214447b382b",
+   "title": "India Names 13 Foreign University Campuses",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOU1EQ3FJeU1jWHZ0QmdseER6UzFjcExHOWZHUmREa2EyZDIyeXYyNk9FMl9DMUFnanVaS3pxMHB4elBpUUdIWDFqQk5obkVtOU1yR3FSanRCUnY4a3NaVUlmWnpsT1J5ei13LU9MbzcwZkJialdyeUVJRWdOcUFDRg?oc=5",
    "source": "CASRAI",
    "region": "India",
@@ -4603,6 +5039,18 @@
    "summary": "From growing up in a financially struggling family in Tezpur to becoming a Co-District Commissioner in Assam, Nuzhat Nasreen's journey reflects determination, ambition and family support. Despite facing financial hardships and societal expectations, she pursued journalism before clearing the...",
    "topics": [
     "General"
+   ]
+  },
+  {
+   "id": "be2c4ee11d97016f",
+   "title": "UGC NET December 2026 Cutoff (Expected): Subject and Post-Wise Cutoff, Previous Year Marks",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTzJkbWRsNVBocE1MRUhsb3Q3ckM1djF2RXAtQXRoQmtzbm9OdUdqVWJKdTBQWHk3SnZBY1dLLVVTd2I3NWVqcG5tMFdQZkRKUGE4MEgzX2w0NC1FVlBmSktJN0tyTFBTX0k4Q2drRFFGengyUVBpX1dlQlY5QnZKZ25KMWJpanh3RGxSTmVtNHRKSnZMdVFvUm9OQ1B4WWdnR0VsQ1dKdS1LdjdrMGctX2pPUjVISDVpdU5oRWRWYW9weFJJ0gHLAUFVX3lxTE9BVUZIV0Y1WkEzMERpVy1fT1pmcG1rOFZaUEpweTdxZXN0UHVLQ3FqRktHYWdCUi1ubTVuOFFjdU03ZTlYTmdHLWV6Q05CaUZkY2kyWmZLaXhMVjg0MFBoYjZVTFo4NG9tTmFVZ0VmRXpFN2VaWklEd0RIc1ZVS1Y1RllfLVl4UDNfRVowejdaZWs3TTZuNDluWTgzaFZfOThPdHNKejZNTTVYOXhDS3hweHpfdTloQ1JiOFV6OXFxSWk1SUVlNzRlU2RZ?oc=5",
+   "source": "Jagran Josh",
+   "region": "India",
+   "published": "2026-12-28T10:36:46+00:00",
+   "summary": "",
+   "topics": [
+    "Policy & regulation"
    ]
   },
   {
@@ -5033,18 +5481,6 @@
    ]
   },
   {
-   "id": "81db1c42554b9ee2",
-   "title": "NEET Exam Dates 2027: Check Registration, Admit Card, Answer Key and Result Dates",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ycXNndmVMeW5SLVl5TnRmUlpBd3dDQTRnbmdoOHRwa1VpRlRQUC1aZzl5QUFFNVVfSE1XVHFtR0xUUTNYWTZPUnAzNTIxUGJlR2o4UFpnVnhaY1Q3b29MTExqOExuRDRiRnVoSTVxOExDdw?oc=5",
-   "source": "Shiksha.com",
-   "region": "India",
-   "published": "2026-12-28T08:00:00+00:00",
-   "summary": "",
-   "topics": [
-    "Programmes"
-   ]
-  },
-  {
    "id": "8ece5bb948511a23",
    "title": "NIT Patna Cutoff 2026",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVTdmdGVGRXpORVBIdHVydFNJZDJEYWhHcm50SUdGMXVnWjJjRkY4MWhpd2ZTN2tVdURtalV3UVkyU1dlVHpFdnY2SV84WXFMVjFnbmVYdHhaNVY3cEthekdiTjRib0FTM0dtc05fejNIQjZXNVNJNFB2SS1CZVFMdVBDcTROQlQtTEpkQ1psaWw?oc=5",
@@ -5054,6 +5490,18 @@
    "summary": "",
    "topics": [
     "General"
+   ]
+  },
+  {
+   "id": "81db1c42554b9ee2",
+   "title": "NEET Exam Dates 2027: Check Registration, Admit Card, Answer Key and Result Dates",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ycXNndmVMeW5SLVl5TnRmUlpBd3dDQTRnbmdoOHRwa1VpRlRQUC1aZzl5QUFFNVVfSE1XVHFtR0xUUTNYWTZPUnAzNTIxUGJlR2o4UFpnVnhaY1Q3b29MTExqOExuRDRiRnVoSTVxOExDdw?oc=5",
+   "source": "Shiksha.com",
+   "region": "India",
+   "published": "2026-12-28T08:00:00+00:00",
+   "summary": "",
+   "topics": [
+    "Programmes"
    ]
   },
   {
@@ -5386,6 +5834,18 @@
    ]
   },
   {
+   "id": "c8eb0c5b7cadb7dc",
+   "title": "UGC NET December 2026 answer keys out at ugcnet.nta.nic.in: Direct link and steps to download here",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOanY5Wk9TbkVrTW85aWgtRTZQOGo0cDJkaXJYZTVPdXc3UHRmRnZPY19YY3ZMSmh4cHBwcFl4aEF6cm5EcV85VFQtd3hKRUZVZUQzS2xLREFlaTNYRWdBTkpSM2J1MVpSV3ZSb2p6aFZ0MDNSNUNRNjE2QzFqNENKWkRnQ2l1Z2ZxVFMwLXVMclVRRUdvZnl4Wm1EYWtodWFWZEJYb2lkN2ZBTThCWjUtQTVLWFhoUzd2b2l5QjYzYWJXUmtDTVl6UTFKT1B4U0dNZUdQZFd1QUJTVUk1RHJtdQ?oc=5",
+   "source": "India Today",
+   "region": "India",
+   "published": "2026-12-28T06:02:00+00:00",
+   "summary": "",
+   "topics": [
+    "Policy & regulation"
+   ]
+  },
+  {
    "id": "587a32ffad698968",
    "title": "UGC NET December 2026 answer key released: NTA opens objection window",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZkw4a0lxbkJlSy1TdEVsMTRFNFd1MjFGUGItalh0MTlFM0hoanNzLVV6MndPR0xPYmVONTJaQldHZVA5UjBtdXlwcTRISXFXX2ZoM3lqRFlrN0c5MkVCWHZKejIzNURJc1p5V2YxWHhVUGo4OFdNbHVYY2UyZ19vcmk1X1RSVm41Zm1jYTV0N1ZYSWdDNTRSWUhnRXFsMVpoQkctbWlsNEJiUUVPNHFTZUVCT0xrR0lNdDltdkdzcGdHLWw5UEQyaGFwSWJUM2dXR3FkNmVoa9IB3AFBVV95cUxNdzUxM3NKV1JSbEx3VzFhVDh3ZDktNVhrWGdzc2ExcGRWSDIzaVBjZzBNOFdnNnhjTmN5YXFaNUMySmdyMTJqVGxoOW1NS3hUNzQwc2ozM3BVdlNicWplWUJSVWhDbC1tOEJpNUYzWDhYcl9MZzZSWVNaM0dkRG0xZzg3b1Y1RWQ3c0x5dlQ3UHF1eVhJX2lGZzlBbnhpSTl2MEV3aXBRX014aEctRDRJWWxieGdIOXRaUkR4dEFyVW81ZDU2WGtGbEJnQWIyNnJkYTAxMnFzRE9oSjVR?oc=5",
@@ -5443,18 +5903,6 @@
    "summary": "RRB Group D Recruitment 2026: The Railway Recruitment Boards have issued an indicative notice for 35,600 Level-1 vacancies under RRB Group D Recruitment 2026. Applications are tentatively scheduled from January 5 to February 3, 2027. Track Maintainer and Pointsman account for the largest share...",
    "topics": [
     "Careers & placements"
-   ]
-  },
-  {
-   "id": "c8eb0c5b7cadb7dc",
-   "title": "UGC NET December 2026 answer keys out at ugcnet.nta.nic.in: Direct link and steps to download here",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOanY5Wk9TbkVrTW85aWgtRTZQOGo0cDJkaXJYZTVPdXc3UHRmRnZPY19YY3ZMSmh4cHBwcFl4aEF6cm5EcV85VFQtd3hKRUZVZUQzS2xLREFlaTNYRWdBTkpSM2J1MVpSV3ZSb2p6aFZ0MDNSNUNRNjE2QzFqNENKWkRnQ2l1Z2ZxVFMwLXVMclVRRUdvZnl4Wm1EYWtodWFWZEJYb2lkN2ZBTThCWjUtQTVLWFhoUzd2b2l5QjYzYWJXUmtDTVl6UTFKT1B4U0dNZUdQZFd1QUJTVUk1RHJtdQ?oc=5",
-   "source": "India Today",
-   "region": "India",
-   "published": "2026-12-28T05:35:48+00:00",
-   "summary": "",
-   "topics": [
-    "Policy & regulation"
    ]
   },
   {
@@ -5747,11 +6195,11 @@
    ]
   },
   {
-   "id": "ff48a4047ca623e7",
+   "id": "775a8706a2fdb676",
    "title": "Odisha invites applications for scholarship at top 200 QS-Ranked Universities; Check details here",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPV1llN1lGQnNSVGtPWUxUSm10eHJHaWlaSWlEMVNhMFBNNWduQlBpd1AyRW5oTTgtM0U1ZmZOTU9veU9zWGFsb3Y5XzFzQlRQOTRXZjN4djlaR2o3Z2QtZzRNdTFGT1FzXzZnNUEyTEFKaXJLRWZPbFpJT3RmbUR6WW1OaWw5TW5MalZaVVhoc0NLN1FzRWVJalZqWTFiSkZuMGU0V1JzYlAtcGdna2ZRX1JMSjFhU0VYZzRjbFBoTTJmRWhlaG5uX1dFUHQwRTdQdVVVeTFzSF9pVy16Mi01OHUzRW0xMXdHT1NOMnh2RdIB9AFBVV95cUxPd2h1VEV1SzFmTDQtZHg2Um8xZkZ6R3pYTTdTbXJSSk5SeG42UlRWdWIxYnc1MzFHTURrZ2RwUklSMmNXbjJPX3NBcGFmMnhVVk1ibWRMQ0dkVmZZWUtQOXhVZUhNekVYYkdKYmxtRTVHQjRWbExwS1k4djFDeHRuQnNjbFJnTjVpQnRTRFBrSDlXSFZVMGVBMmFKQkx1U3gwblpjcTRtRXpWRjc4cFJxZ2M2Q1Q3U2tkZ1R0UGJwdmhDOEp5WFY4YkFnY0hRVXZLdWZ5am4yVzIzeGdQZVZjc0NIcVFoT2wwb3NIVjctRWM3T3ox?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQXI5SWMyUE1YOGkwdVpvWENtX0g1OU1lU2lidmdWUjFiVFNEXzlDMGRYdlBzczFRVWN6X0lLWTl5aURQS1FET1F5ZFlJLUVIZHkyV0N3VmFYbnMyaF82Y0kyaEViNzFtUGxVRVBLaTBWU2M5NG9QakdxcEh6QVRDYWtRMHkwVU9UQ1JkaDZ0bnRNX3NGMFcxWEVheTNJRTBlVXA2S1l0dVRKQWdXcTlXTFd4QWVCbnRSN0lxeVNEWGw2U3p0Mld2UFNRN2VzZHEtM0tUOTlYMnluZ2E3ZVVxdGJZM1F5eDhzSERNRnRQZUk2dUJybUNwcm930gH_AUFVX3lxTE8wV3JrUnZUeG5fQ1FpSzdHMXBYci1KRkV0TGxHcnNWZm9fM1FqazhkR2k0dExvOGpyT3BUMllNOHo4WmJDa3hSNGdFU3h2QkVwWmYxd0xaTzNzdlQ5TzNBXzdLaU9PeWo4dDJTZ3ZiazY0azBfRTBmbmpHQ0xGc2xnQ3NxQlc3eFFJQkVaNk5ybXNCZnZUd3c1ZDB4N20yakZGaFBLV0NjQ3BMazZxdUliMnpUZktUUUYyOHdRTDFKQzJpZ0Q4VnN4SXEwQzVEaml4MU5KVEFYRlpnSGhzVlVCb2NqZlF2OHNFWlVtVTdtczRjeURhUFVFdF96MnQ2VQ?oc=5",
    "source": "Education Times",
-   "region": "Global",
+   "region": "India",
    "published": "2026-12-27T21:47:00+00:00",
    "summary": "",
    "topics": [
@@ -5927,6 +6375,18 @@
    "summary": "",
    "topics": [
     "Rankings"
+   ]
+  },
+  {
+   "id": "6b1802d411a2aa42",
+   "title": "UI bags £20,000 to turn students’ ideas into businesses",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tSnJsT1djMmxMeUdrMlFwaHI5NzVrLV9DQkViQnJUZUpqc2RycGluckh0Y2VvTmFpR3VRQm0xa1RzcmZTZmRKYUZhcmJmZ1B5RDBaOTltZ3RVaWVPZDVjQXRrdnh2Ny02QlFNbGtIaHVCZnZ6X05nYVBYbw?oc=5",
+   "source": "The Sun Nigeria",
+   "region": "Global",
+   "published": "2026-12-27T15:25:05+00:00",
+   "summary": "",
+   "topics": [
+    "General"
    ]
   },
   {
@@ -6486,6 +6946,19 @@
    ]
   },
   {
+   "id": "45f9a187877994d7",
+   "title": "IIT Fees Structure for BTech Courses 2026: Check Coursewise Fees for All IITs",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONzAwVzJPV05uc1c3ck1TcTh2dU1jVEVNVUFkR2l2OXZqQURJSUl6QXlvQUw5QVlYSjd0aXZCTFFOUHNLbFBqMnF2eDFzZ29FVm5FQkk0VWs3NTBIcXlWX29HOHdBMHhyLU5JakJidU9qVWFsRDI5OUhTZUxhZVBFNjVEU0tDaFpkbG1nNw?oc=5",
+   "source": "Shiksha.com",
+   "region": "India",
+   "published": "2026-12-27T08:00:00+00:00",
+   "summary": "",
+   "topics": [
+    "Programmes",
+    "Pricing & funding"
+   ]
+  },
+  {
    "id": "7f7244122707f58c",
    "title": "IIT Kharagpur MBA Fees: Check Fee Structure, Scholarships and Other Details",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbzBLcmRXRThqLXpkcC1sdUVZcXFNRFpjTlNXVGNDcEVTTXQ1WE9LeFJJOGVobXlyU0ZJRnppM0h3M2QxWDRCREl5SWNNeWZjd0p2cXhOS0tIdUVyWGhhNGMxRzJ0Z2lqbVg0bFQwRU1aeVNYNkU0RFpiMlVxcEZtSGpPZmE3ZXFrNDJza2tYNlhSVHpFbXR6VEpYeDlKbmx1Y2pOT0pmWERpcE10TjVjWGFmMW1uSWhMRDdqOV91cW9pU1dHYnNV?oc=5",
@@ -6497,19 +6970,6 @@
     "Pricing & funding",
     "Programmes",
     "Research"
-   ]
-  },
-  {
-   "id": "45f9a187877994d7",
-   "title": "IIT Fees Structure for BTech Courses 2026: Check Coursewise Fees for All IITs",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONzAwVzJPV05uc1c3ck1TcTh2dU1jVEVNVUFkR2l2OXZqQURJSUl6QXlvQUw5QVlYSjd0aXZCTFFOUHNLbFBqMnF2eDFzZ29FVm5FQkk0VWs3NTBIcXlWX29HOHdBMHhyLU5JakJidU9qVWFsRDI5OUhTZUxhZVBFNjVEU0tDaFpkbG1nNw?oc=5",
-   "source": "Shiksha.com",
-   "region": "India",
-   "published": "2026-12-27T08:00:00+00:00",
-   "summary": "",
-   "topics": [
-    "Programmes",
-    "Pricing & funding"
    ]
   },
   {
@@ -6541,6 +7001,18 @@
    ]
   },
   {
+   "id": "7e2f84b3b5da0806",
+   "title": "Developments That Shaped Higher Education in 2026 (1)",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR0xMa1hzZEZWX3JfVEkxdlUxWGhETURSRnNvN3hhblp1ZUhYeDdRNUxhbXpiV2o0R3cyVlJvWGdsSEVYQ1otSzBqWWJVUllwWjdFUXlJYmRfcWYtMTRuSTBVOXh2blM1dVlLTjRsRV9ral90VDExVk1vclJ3R09jMDZORi16SzZKX21aaXRuV0pHdw?oc=5",
+   "source": "YÖK",
+   "region": "Global",
+   "published": "2026-12-27T08:00:00+00:00",
+   "summary": "",
+   "topics": [
+    "General"
+   ]
+  },
+  {
    "id": "be463e8929bb73df",
    "title": "Baby IIMs- Fees, Courses, Cut offs, Admissions 2027",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWXRqa3JsQ284X1ZGWnFmdWNFNnVKaFRyYmYydzZ4LWlkN0hwMW5KMnRKb0ZPVDVZRC1WSmVpM3FUb05TZlVtaG43X3d1LTBDdXhpOUxocE0tdENTX0JyZG1INEg0aVhhYzJuNlQxQjFCTnpIbTlmd2lKLXBDMkNRWWVqLW5EQnB3N19ud0pGbEZiaE5EVHhN?oc=5",
@@ -6551,18 +7023,6 @@
    "topics": [
     "Programmes",
     "Pricing & funding"
-   ]
-  },
-  {
-   "id": "7e2f84b3b5da0806",
-   "title": "Developments That Shaped Higher Education in 2026 (1)",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR0xMa1hzZEZWX3JfVEkxdlUxWGhETURSRnNvN3hhblp1ZUhYeDdRNUxhbXpiV2o0R3cyVlJvWGdsSEVYQ1otSzBqWWJVUllwWjdFUXlJYmRfcWYtMTRuSTBVOXh2blM1dVlLTjRsRV9ral90VDExVk1vclJ3R09jMDZORi16SzZKX21aaXRuV0pHdw?oc=5",
-   "source": "YÖK",
-   "region": "Global",
-   "published": "2026-12-27T08:00:00+00:00",
-   "summary": "",
-   "topics": [
-    "General"
    ]
   },
   {
@@ -6973,6 +7433,18 @@
     "Rankings",
     "Programmes",
     "Pricing & funding"
+   ]
+  },
+  {
+   "id": "adda62fcf577f919",
+   "title": "Letters of Approval handed over in the presence of the Union Education Minister, Shri Dharmendra Pradhan to University of Bristol, University of York and University of New South Wales to set up campuses in India",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wcEdDWHFQZk5IMU9NalgzUUtoa0FDa1NRUXF4WDIxS2t4Vk1CM0FQMDFyZXNQWjZRanRLU09PVHJtTDdQbGFUOV9sM1pPN3U1ankwWHNGNmhBdm9kRmZzbURKdkY1T1Z5QWNPdVVnLXlPU3E1T2lRUHJRaw?oc=5",
+   "source": "Press Information Bureau",
+   "region": "India",
+   "published": "2026-12-26T16:44:44+00:00",
+   "summary": "",
+   "topics": [
+    "General"
    ]
   },
   {
@@ -8162,18 +8634,6 @@
    "summary": "",
    "topics": [
     "Careers & placements"
-   ]
-  },
-  {
-   "id": "91481ab664a4b11b",
-   "title": "Letters of Approval handed over in the presence of the Union Education Minister, Shri Dharmendra Pradhan to University of Bristol, University of York and University of New South Wales to set up campuses in India",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WenYtdVFjck5VU0tFaFJuUXhWLTlsSW41dWhHcXNPdFI4RlZHZEZlSFZJWk9wb1JDOEM5WjM1bFVHcE90eXg1S3Z6aGlUTm4tazBnVlVma0ItSGE0bG04NGVBMXF0NEQ3UVpPd252NHl0WFdvNFVJaEhjcw?oc=5",
-   "source": "Press Information Bureau",
-   "region": "India",
-   "published": "2026-12-26T03:11:15+00:00",
-   "summary": "",
-   "topics": [
-    "General"
    ]
   },
   {
@@ -10730,6 +11190,18 @@
    ]
   },
   {
+   "id": "12002868d4591003",
+   "title": "CAT 2026 Objections: 6 Disputed Questions, Expert Analysis & Normalisation Impact",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRDZGbmZiQm1HMVRhTFJUMDhBLXJ5WkhVNHNCbDh1bG1wVlRWSl9UaDBSaVJRRmwxdE5tdXEwQTBVem1IRHU1X0VMaGlTeW5GZjRRamh0N1FRMFlWaTBSMWlVNktlY1FUbC1OcS1QZG14ZG1wMFp6dTk2TUFDRlhzaTc3Y2trRjVTb3J0UUcyWmE0bl9Wbml2Y0VxWm1MLWlhblBsazkyajNmUDMwY1hWNE1KS2RKcmhVZTdF?oc=5",
+   "source": "Careers360",
+   "region": "India",
+   "published": "2026-12-24T08:00:00+00:00",
+   "summary": "",
+   "topics": [
+    "General"
+   ]
+  },
+  {
    "id": "0f27e65311797b90",
    "title": "IIT Ropar, Stratinfinity sign pact to link AI research with global capability centres",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYzF6M25QRFBVaFpqeXo5d3FtVHVFc3B0Rl82aTNrUDFjdlhUNXB3MjgyT0swaXRDYUpRRHV3RnUzWlJuQVFLblpuZFF3VDZ1QTVVbHJxMXdDZ09mU3dSaHljWi14X0ZOenBXeUFjVkk1T1NZM0NpMFAxbmQ0c3I5ekJ2V2NOa3ZaUXRXYTN2b0hJbWR5Ump6YWtXcTdVUjJXbHVtUGJHcEZ1VlJzOG1SUHdaMzFSa0ZZNmRWRm5hSXFjTEZhN0VmNVNjSmJPUVp6by1ZUmNodTQ1bXRJ?oc=5",
@@ -10740,19 +11212,6 @@
    "topics": [
     "Innovation & edtech",
     "Research"
-   ]
-  },
-  {
-   "id": "ccc07d498f657a00",
-   "title": "AIAPGET Counselling 2026: Stray Round Dates, Registration, Fees, Seat Allotment Result",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2TjRNRl9LbWROMENKdk1QcE9YOWpkUlF2T1RlanQzWDkzS1RHUC16azBRNC1iU1p2bUNxbUdISUxiS1lVS2hXT1U4aVRzTmNJcjViU1BpMGcyMmpaY3dnNE5QbVZtOXQyTXY3YndBcEZZYWNVNFpnbEE2RXRQdw?oc=5",
-   "source": "Shiksha.com",
-   "region": "India",
-   "published": "2026-12-24T08:00:00+00:00",
-   "summary": "",
-   "topics": [
-    "Mental health",
-    "Pricing & funding"
    ]
   },
   {
@@ -10817,15 +11276,28 @@
    ]
   },
   {
-   "id": "12002868d4591003",
-   "title": "CAT 2026 Objections: 6 Disputed Questions, Expert Analysis & Normalisation Impact",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRDZGbmZiQm1HMVRhTFJUMDhBLXJ5WkhVNHNCbDh1bG1wVlRWSl9UaDBSaVJRRmwxdE5tdXEwQTBVem1IRHU1X0VMaGlTeW5GZjRRamh0N1FRMFlWaTBSMWlVNktlY1FUbC1OcS1QZG14ZG1wMFp6dTk2TUFDRlhzaTc3Y2trRjVTb3J0UUcyWmE0bl9Wbml2Y0VxWm1MLWlhblBsazkyajNmUDMwY1hWNE1KS2RKcmhVZTdF?oc=5",
-   "source": "Careers360",
+   "id": "5509a84aaf451cb8",
+   "title": "NIT Goa Cutoff 2026",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbHlWVE90RlRSQWRKNnJhZTg3eFN4SVU1WV8tanFNZGxHaUYyb2l2ejJ2SS1ydFFONU93eXl1eUEtWTlKRmpuSXlNU2ZKSkdEMWloUFk1QUFLaVRLSzFRYjFzT25VYXZRdGFSeVNneG1tbi1IZFZqUm4yU3IwMzE2RnpvQ3E5NER6U3hUcWpGVjN1b2RYZGc?oc=5",
+   "source": "Shiksha.com",
    "region": "India",
    "published": "2026-12-24T08:00:00+00:00",
    "summary": "",
    "topics": [
     "General"
+   ]
+  },
+  {
+   "id": "ccc07d498f657a00",
+   "title": "AIAPGET Counselling 2026: Stray Round Dates, Registration, Fees, Seat Allotment Result",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2TjRNRl9LbWROMENKdk1QcE9YOWpkUlF2T1RlanQzWDkzS1RHUC16azBRNC1iU1p2bUNxbUdISUxiS1lVS2hXT1U4aVRzTmNJcjViU1BpMGcyMmpaY3dnNE5QbVZtOXQyTXY3YndBcEZZYWNVNFpnbEE2RXRQdw?oc=5",
+   "source": "Shiksha.com",
+   "region": "India",
+   "published": "2026-12-24T08:00:00+00:00",
+   "summary": "",
+   "topics": [
+    "Mental health",
+    "Pricing & funding"
    ]
   },
   {
@@ -14087,9 +14559,9 @@
    ]
   },
   {
-   "id": "b9201c0a1783ec0b",
+   "id": "77de5829bbd1b741",
    "title": "NIRF Rankings 2026 Release: Madras HC Dismisses Plea Against Negative Marking, What Next?",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdWtUSEIzRFFtb2JCeG9PWVhYQkpIM0NGYy14QTBYaW9FNkNlLW52NjJSR0ZudmhJWmY0U1ZHelRwZDJ5TjFDMXg4TlFMX1VvUzhkMlBfbFJCb0c1S1FzRVlqWEVXYXVPNC1TTUl6MGk2eS16RnVFZDd4QXFEMFVtLUtHeUpTTUJxWVpPbDVLNmZCSmptbmNrdjUtRTl1RnRGN1BlVURsdW9wWEpyanZMYm53czZWa291Ui1IeGtXM05lRFNxVklDcFZyNW7SAdIBQVVfeXFMT2NUU29DRHk5cHJmcFlkUHdSMDUzY0J0VTZJeW1oTnAwdmw3dVU0NU9ZdmJqWl9IdmJQUzRDa053a2pSbExzUE94TlM1RDRTdEt3VDVpUUZEWTdjWGFaUFpFMzVWMlM3cFJjaEtEWWx4M3FNUXhnRVNPWTJ4ZWE5dnpCTDJrMFNxWWU4X245ZUtra2Fkc2NoLUVLakFhVVNqWkdrQVQ3cUpCS1VuakhjaXh5MjIyaDJUZnAzYm43cnZCYW4ybGI2ZVlRRWNaMFE4V0tB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdWtUSEIzRFFtb2JCeG9PWVhYQkpIM0NGYy14QTBYaW9FNkNlLW52NjJSR0ZudmhJWmY0U1ZHelRwZDJ5TjFDMXg4TlFMX1VvUzhkMlBfbFJCb0c1S1FzRVlqWEVXYXVPNC1TTUl6MGk2eS16RnVFZDd4QXFEMFVtLUtHeUpTTUJxWVpPbDVLNmZCSmptbmNrdjUtRTl1RnRGN1BlVURsdW9wWEpyanZMYm53czZWa291Ui1IeGtXM05lRFNxVklDcFZyNW4?oc=5",
    "source": "Telegraph India",
    "region": "India",
    "published": "2026-12-23T06:00:28+00:00",
@@ -14546,6 +15018,18 @@
    "summary": "",
    "topics": [
     "Rankings"
+   ]
+  },
+  {
+   "id": "f7176e7a9cd60669",
+   "title": "Da Nang students confidently compete in foreign language competitions.",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeG5xMFV0Z0hJWjFQUkJpQ2gwQklkRGFBcm80ZXQtcXVFYm1qbmlJOVZsblAydUdXOER4LWNzUUJrb01Yb05yY2ZhVHlnVE5qdUJZZWFtZ3FkOVFER0hRRVRxM0wzbXNRelRVOTNuQm93S09NZmV2OVR1emo3TTJEMUJOZ1d0UGJk?oc=5",
+   "source": "Vietnam.vn",
+   "region": "Global",
+   "published": "2026-12-23T02:15:54+00:00",
+   "summary": "",
+   "topics": [
+    "General"
    ]
   },
   {
@@ -16240,18 +16724,6 @@
    ]
   },
   {
-   "id": "f5c15c351b01c34c",
-   "title": "SNU Kolkata Placements: Highest Package, Average Package, Top Recruiters",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObkVxd0s3SEhJbDBsWW1jRUNXMDZCeUFOS0RfRHRNVFo4cnZIWWw1WHpoVXlJd0c5VGU1MFUzaUtOWjROX0wzaTAzYUxGMkdFQ0UtZjd4anZFTlg2NTNHVHlUWnQ1b25XM29YRG9hWjUxX3hxbTNyTkdRaHRGLW50VVdoazhKRTYxMVR0ZUd3?oc=5",
-   "source": "Shiksha.com",
-   "region": "India",
-   "published": "2026-12-22T08:00:00+00:00",
-   "summary": "",
-   "topics": [
-    "Careers & placements"
-   ]
-  },
-  {
    "id": "82f15943816b7450",
    "title": "CLAT row leaves aspirants anxious, disrupts admission plans and takes mental toll | India News",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY2FfU0RaTVk0bnZ5NG1nQnNyVHpUcVNqc1AxUmJiRThjNlpiX0pfZTlvdmxUQ1VtZEY2RU8zaXdTalh4Ul9rQUotdTFzc1pWX3JOamxrWDFrVkdHT2FiT3hqTU1XYzh2d2p3M0JiS2drRHZyOEk2S0h2TzRuTTVycXREZmhoOE00TU0xRU5yRk5aUXRfV0hER1RIY01QQkkwNzF3Y3U1eXFQc2J1WXdmQjlaQ2x5Q0g0aVZKUVVfTnh3Y21wZ2xNQTQ4Mk1ZcWtGSnA4a3NCcXUtS2PSAeABQVVfeXFMT1BlZnZqR2ltUFhBUVAtUzlVbGY3MjV1UjV6Ukd2Z042akYtTFU4djRZZ0FveDRIQlhEeW10N0VjdmtmR1ZDM0ZLcmJVMHdhM0FpZ2pscHdSUXNMc0REUlpVMDIxMGd2Nkxzdk9TR2h5VFU4S3lSa2lFVnpsTjhDdTdTQV9KUUhvNGR3RlA0eVYwZEV1bXNGYTYxVlFVYWZaT3hUWGFvbDhfYS0yVlEzS3ZiQTdkTGNHVU14bDlKSHh4UkRzTlRsZnZ6ZVpQNHhWWFlJMVlLQ3cwU2lNQUNUTHU?oc=5",
@@ -16286,6 +16758,18 @@
    "summary": "",
    "topics": [
     "Study abroad"
+   ]
+  },
+  {
+   "id": "f5c15c351b01c34c",
+   "title": "SNU Kolkata Placements: Highest Package, Average Package, Top Recruiters",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObkVxd0s3SEhJbDBsWW1jRUNXMDZCeUFOS0RfRHRNVFo4cnZIWWw1WHpoVXlJd0c5VGU1MFUzaUtOWjROX0wzaTAzYUxGMkdFQ0UtZjd4anZFTlg2NTNHVHlUWnQ1b25XM29YRG9hWjUxX3hxbTNyTkdRaHRGLW50VVdoazhKRTYxMVR0ZUd3?oc=5",
+   "source": "Shiksha.com",
+   "region": "India",
+   "published": "2026-12-22T08:00:00+00:00",
+   "summary": "",
+   "topics": [
+    "Careers & placements"
    ]
   },
   {
@@ -19045,6 +19529,19 @@
    ]
   },
   {
+   "id": "337ccc2b3199b268",
+   "title": "Cheapest Universities in Germany 2027: Fees & Courses",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRmYyTEQ1Rm9CSXZtRUJrc0V4bTdDdmZ6T0ZDVktkTkgyQWc1X1BzakNMZ1ZjZzRvODItNnEzWW9MVGFyTVkyay1kVEd5NEJNTWx1X3FKMlMwS2J6WjUwQVhJQkxaV3VubjdpNVVQQmJaa1plZ3NOVDJLd1lwQlUzWm9IOXRldlVXR3RGUDRn?oc=5",
+   "source": "Shiksha.com",
+   "region": "India",
+   "published": "2026-12-21T08:00:00+00:00",
+   "summary": "",
+   "topics": [
+    "Programmes",
+    "Pricing & funding"
+   ]
+  },
+  {
    "id": "f5de7f8f97208d24",
    "title": "Top MBA Entrance Exams 2026-2027: Check Updated Registration & Exam Dates",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM2xsUTVueF8tc0NlZlpCeWdLUGtsWHNyUVkyZVJwVzZnQkVSLXlnTk1XRTB5VXlkbUlrVTlWTm1NbHBJRE9OdmtlZ2gyY2NMbEozb3NYMUZDc25zTjdGUzlRR1NkU0dfQkhLTUJrV3d0UEQwQmhqcVd2SkEwQjZXeFJvb2RLWUZEWGctXzQtTnZRTkZXSlVHejJR?oc=5",
@@ -19054,19 +19551,6 @@
    "summary": "",
    "topics": [
     "Programmes"
-   ]
-  },
-  {
-   "id": "337ccc2b3199b268",
-   "title": "Cheapest Universities in Germany 2027: Fees & Courses",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRmYyTEQ1Rm9CSXZtRUJrc0V4bTdDdmZ6T0ZDVktkTkgyQWc1X1BzakNMZ1ZjZzRvODItNnEzWW9MVGFyTVkyay1kVEd5NEJNTWx1X3FKMlMwS2J6WjUwQVhJQkxaV3VubjdpNVVQQmJaa1plZ3NOVDJLd1lwQlUzWm9IOXRldlVXR3RGUDRn?oc=5",
-   "source": "Shiksha.com",
-   "region": "Global",
-   "published": "2026-12-21T08:00:00+00:00",
-   "summary": "",
-   "topics": [
-    "Programmes",
-    "Pricing & funding"
    ]
   },
   {
@@ -20333,6 +20817,18 @@
    ]
   },
   {
+   "id": "b5a6dbfd80d5c8f7",
+   "title": "Office hours still matter",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxUUZjVFJ5RTA3WXd3cm9TajJoRl9RVDBDWjhTZjE2VWNsUzhBYTlSdTRXQ1J2R2JrZWRXbFlQeTFpMHNSVlplOWl3Nm9hd1d3SWdyZnIyUHY0SnNEVUpsMnc0cjNWOXlvVmg2Nm81YVRiX0NMRGFpTw?oc=5",
+   "source": "Times Higher Education",
+   "region": "Global",
+   "published": "2026-12-21T00:09:05+00:00",
+   "summary": "",
+   "topics": [
+    "General"
+   ]
+  },
+  {
    "id": "ca75d126a8e40dd5",
    "title": "How to teach students to stress-test AI-generated code",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQenhVbGJ6Z0Q0ZVRvTS1xNElyU01sQkVKNmJRYUlWT1AzN1JYekdQZXFFTmtZcUNJejVTRVlQNkxhNGlfa1l2NnRVTlNTcG13SXJYNW9rWUVMc0c4YnBXVWdHenhVMkxBcVNxMDJpUFI0VE85MF9LSkJGa0k3cE9PV291ZGNEMDBSeWNURm5fczVCaFEx?oc=5",
@@ -20343,18 +20839,6 @@
    "topics": [
     "Mental health",
     "Innovation & edtech"
-   ]
-  },
-  {
-   "id": "b5a6dbfd80d5c8f7",
-   "title": "Office hours still matter",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxUUZjVFJ5RTA3WXd3cm9TajJoRl9RVDBDWjhTZjE2VWNsUzhBYTlSdTRXQ1J2R2JrZWRXbFlQeTFpMHNSVlplOWl3Nm9hd1d3SWdyZnIyUHY0SnNEVUpsMnc0cjNWOXlvVmg2Nm81YVRiX0NMRGFpTw?oc=5",
-   "source": "Times Higher Education",
-   "region": "Global",
-   "published": "2026-12-21T00:09:05+00:00",
-   "summary": "",
-   "topics": [
-    "General"
    ]
   },
   {
@@ -22091,15 +22575,15 @@
    ]
   },
   {
-   "id": "a425355dca8b4c8d",
-   "title": "US court deals Trump fresh setback in Harvard student ban case, in win for foreign students",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQT3c5NEtBbUZ0MmtTVlowZFoxOTBVTi1NdzNWamN0MW9oZDJvMjhaTVhEWEhEM1M2Y0JyVnFsZFA4WTBwcklJM3lVYTB6RVdEMC03S0xWX0Q0Zzc0MGFvVTUtd3laUEUyQ0VHckJkeXlXeDRDeFFkWk5lMTEzWFpRalhYQV9RX3RyVHpEejBnLThoRmxYZWtzVG5LOUVKOEF0aWhyMFRFLWJpRDEtUU9LMlcxNFBTdWRIRy10NEQ1T1ZDRHl2aU9XV0hiUHZzUW9abDc4el9OVHRQSXRDOFFELXBZajJTSmJCYXBaRmYtdWlMVVRzbUHSAfsBQVVfeXFMT0ZFQ1JLS3ZwNWNIMnNqZENfeEJYUzA5cU1KYzVlN3lUZjNjWXlKOG91TUExWmZwTnFuREVZaVQzaldYQWlnUXJzU2V2S1VNa2x3dGRMNVkzTEc2Ujd2cnhxNUV1VXJqZjRBcGswc3BYOEFFd3hfTGQ3TEcxSktXdHM2TjdNYWd1UnhieG1zUWgwVDZndXotWXMzQTVQc0lLQ1Zvb3NkZkd4U2JSOWhKZ19GUVRkRy04WFd3azU0ZnJTdE1heHNvWFNCcHIxb3VNM2x2ZHM2R0p4SzJJaTRteG5kR0pkdXVxUlhBQTI2dGVkck1vZXhXNGE5RkU?oc=5",
-   "source": "The Economic Times",
-   "region": "Global",
+   "id": "1cfd5d9f313b0118",
+   "title": "Unpacking the stress-resilience dynamic in college students: the double-edged role of coping strategies",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tV2w1Zldsc3dTOXhqdzQ0Zk9vTVZZcmRxc3JqVzZJUmZ6bmlfZUdkOXZWUUt6c3czcXhsYk5FNXpUeC1QM182RWhFa0l5Z3NJcTFJY0NsUnkxeDJTYXJ3?oc=5",
+   "source": "Nature",
+   "region": "India",
    "published": "2026-12-19T08:00:00+00:00",
    "summary": "",
    "topics": [
-    "General"
+    "Mental health"
    ]
   },
   {
@@ -22112,6 +22596,18 @@
    "summary": "",
    "topics": [
     "Pricing & funding"
+   ]
+  },
+  {
+   "id": "a425355dca8b4c8d",
+   "title": "US court deals Trump fresh setback in Harvard student ban case, in win for foreign students",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQT3c5NEtBbUZ0MmtTVlowZFoxOTBVTi1NdzNWamN0MW9oZDJvMjhaTVhEWEhEM1M2Y0JyVnFsZFA4WTBwcklJM3lVYTB6RVdEMC03S0xWX0Q0Zzc0MGFvVTUtd3laUEUyQ0VHckJkeXlXeDRDeFFkWk5lMTEzWFpRalhYQV9RX3RyVHpEejBnLThoRmxYZWtzVG5LOUVKOEF0aWhyMFRFLWJpRDEtUU9LMlcxNFBTdWRIRy10NEQ1T1ZDRHl2aU9XV0hiUHZzUW9abDc4el9OVHRQSXRDOFFELXBZajJTSmJCYXBaRmYtdWlMVVRzbUHSAfsBQVVfeXFMT0ZFQ1JLS3ZwNWNIMnNqZENfeEJYUzA5cU1KYzVlN3lUZjNjWXlKOG91TUExWmZwTnFuREVZaVQzaldYQWlnUXJzU2V2S1VNa2x3dGRMNVkzTEc2Ujd2cnhxNUV1VXJqZjRBcGswc3BYOEFFd3hfTGQ3TEcxSktXdHM2TjdNYWd1UnhieG1zUWgwVDZndXotWXMzQTVQc0lLQ1Zvb3NkZkd4U2JSOWhKZ19GUVRkRy04WFd3azU0ZnJTdE1heHNvWFNCcHIxb3VNM2x2ZHM2R0p4SzJJaTRteG5kR0pkdXVxUlhBQTI2dGVkck1vZXhXNGE5RkU?oc=5",
+   "source": "The Economic Times",
+   "region": "Global",
+   "published": "2026-12-19T08:00:00+00:00",
+   "summary": "",
+   "topics": [
+    "General"
    ]
   },
   {
@@ -23910,507 +24406,6 @@
    "summary": "",
    "topics": [
     "General"
-   ]
-  },
-  {
-   "id": "b17bbf2ab79c4a16",
-   "title": "How many times can I take the IMAT?",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fOWlQX3NSNXlYYkdxTTd6VERBMnc1RGFvNkl2Z0p5QTRBVTIzV3kxY0xlZmFCazRyTXRoajZ1aXBvWkdBQzFaenNTVklmVnVMaUNIX1BCQXR4NVo2TEc0RldFeVZwa2tSZ2ZhTV9RQTNGVHlnemJCeVNRUQ?oc=5",
-   "source": "Shiksha Ask and Answer",
-   "region": "India",
-   "published": "2026-12-18T09:56:35+00:00",
-   "summary": "",
-   "topics": [
-    "General"
-   ]
-  },
-  {
-   "id": "8f153bbba882bbad",
-   "title": "Can Indian students take the IMAT in India?",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTmZnR1Q2VXhNbDVmVEdkQ0Y3cWRwTHdZcHZsV0IyVmxmR3l5dE9IVUxCSWtBbGJLWjlWNS1uU0R0RV9RaGVlX1VZQTIydXEwQ2U4Vkc1ZlU4LWMxaEEtRFhlX21CSFBDQkdDREpmYlVuSTVBMjFSM05kd2hES2hvODNiUmo0UQ?oc=5",
-   "source": "Shiksha Ask and Answer",
-   "region": "India",
-   "published": "2026-12-18T09:55:21+00:00",
-   "summary": "",
-   "topics": [
-    "General"
-   ]
-  },
-  {
-   "id": "7f984985b9560897",
-   "title": "CLAT 2027 Toppers (OUT) Live, UG and PG Toppers List, Marks and City-Wise Toppers",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVVEzU01LMVh5RWZPYm9zTnpSY3ZiQWIzY0dPa3paQ1ZmckYwb0NxZ0gwMVhWc1U2Z3dlbENoNEpyM0phaFFMeXVXNHdyenU4Y3JXWm1HQjhCSkI2QnJWdUduY1ZJdUYzMFJjX3FxWTMxUFlPblNVUkduaEtVZEN0cUVkVVdXdHVBWHBYMjkyYWVTQWRFbDZ4c2lwU3I4UnpPVUVCMXZYdHFnUi0td0E?oc=5",
-   "source": "Careers360",
-   "region": "India",
-   "published": "2026-12-18T09:51:00+00:00",
-   "summary": "",
-   "topics": [
-    "General"
-   ]
-  },
-  {
-   "id": "246cc7591630a5df",
-   "title": "CLAT 2027 scorecard released at consortiumofnlus.ac.in; check results, ranks and counselling details",
-   "url": "https://timesofindia.indiatimes.com/education/news/clat-2027-scorecard-released-at-consortiumofnlus-ac-in-check-results-ranks-and-counselling-details/articleshow/136847535.cms",
-   "source": "Times of India: Education",
-   "region": "India",
-   "published": "2026-12-18T09:49:34+00:00",
-   "summary": "CLAT 2027 Result OUT: The Consortium of National Law Universities has declared the CLAT 2027 results for undergraduate and postgraduate programmes on December 18. Candidates can download their scorecards through the official website using their registered login credentials. The examination was...",
-   "topics": [
-    "Programmes",
-    "Rankings",
-    "Mental health"
-   ]
-  },
-  {
-   "id": "abfa646b9d8cd9e3",
-   "title": "Press Release: Focusing on Teacher Empowerment, the Ministry of Education and Culture Strengthens the Indonesia–Republic of Korea Education Partnership",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOUWxxajRCdWR6NV96U2FQeTRBSGNqSnFnSzNYU3pYSDhoQ2ZyTTlEa3dOZHpQZHY3YkVOVlRQR282Zk9qbHhNMk9VSzA5Q2MxMDNSeUczVnAxUlJDeC1jZ0x5bWhsLTYzTDBrRXhjTEJPOXp6REJsOW9QdjNDaGE3NWFrZ2I1VXBVNTk4WDBfUnpnX0tBcGJKWWpuSW5BbHVwS3pOdmFpam1xRUZvNzdrSEZuVTcyTmE5VDI3Qzl3dkdMV3FxdmNhNUJ3cFBWQ3VIY2szSXVTMXVTcTV0ZjZFazJNM0J1YWJHeWJYRXV1WkNpbGROeGtfTS1FdEIwS1FrMmVob2JZSWI5T1VGM0hmeVNTZEc5aGZVaGc?oc=5",
-   "source": "Kemendikdasmen",
-   "region": "India",
-   "published": "2026-12-18T09:45:00+00:00",
-   "summary": "",
-   "topics": [
-    "Pedagogy",
-    "Policy & regulation"
-   ]
-  },
-  {
-   "id": "8c26542b82163903",
-   "title": "CLAT 2027 Rank-Wise College List - Available NLUs in your rank range",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14QnlRaVgwU19lVzNqbGZsRVFZQ2VJQ3V5SXdnRzYybmppdFF3YVlWUW02cGdjRGNBRkR4alFEcWZ6WXEybi1VaTNXbkQwNG1NTHJDLVczaVVpdi1uRUZaRDdZSVFEOHYyS1dqSGk1UEU4NlhMT01v?oc=5",
-   "source": "Careers360",
-   "region": "India",
-   "published": "2026-12-18T09:44:00+00:00",
-   "summary": "",
-   "topics": [
-    "Rankings"
-   ]
-  },
-  {
-   "id": "715bdfbb4a91a79a",
-   "title": "Others refused the job, and his boss warned he would likely fail, but Kerala-born NIT Surathkal graduate Thomas Zacharia took it and went on to lead US-based Oak Ridge National Laboratory, home to four No. 1-ranked supercomputers",
-   "url": "https://timesofindia.indiatimes.com/education/news/others-refused-the-job-and-his-boss-warned-he-would-likely-fail-but-kerala-born-nit-surathkal-graduate-thomas-zacharia-took-it-and-went-on-to-lead-us-based-oak-ridge-national-laboratory-home-to-four-no-1-ranked-supercomputers/articleshow/136840532.cms",
-   "source": "Times of India: Education",
-   "region": "India",
-   "published": "2026-12-18T09:39:30+00:00",
-   "summary": "Born in Kerala, Thomas Zacharia transformed his career from a young engineer into the director of Oak Ridge National Laboratory (ORNL), one of America's leading scientific research institutions. Despite being warned he could fail within six months, he spent 35 years at the laboratory, overseeing...",
-   "topics": [
-    "Research",
-    "Rankings",
-    "Careers & placements"
-   ]
-  },
-  {
-   "id": "fd41e66da236d608",
-   "title": "'Court Not Bound By UGC Panel's Views': SC To Examine Challenge To Review Of Equity Rules",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdm82bGhUenJoLUVBMndjX2VwZkV1Y3FMTGhSdWhiOUhfUTZWakFDZ19uZTlpUnVJNHF4cFNaOUJETmZVMFFmdUdqbHdJNm9wUFNQYVJ0amZrZUs1bmhWUzMxZmh1MC1xXzRHTlZHMG1veWR2Rjd6bkN3Vm5sTU9DRzVpRkxHbjVTU3RuQnJoVEVoZktJSTg2MmxzODJobEZEOVJIcEhSSW9aRHd0MDY0dldIVHc3ZktJcVI0Vnh5NG4zMVE5UTdzOGdHVWhVeWJ0UXfSAdcBQVVfeXFMUFBCQ2oyZzNmWEJrVEZvSFdUc3VMeXBvZDRnZXpRMXFTSml1YUlWR0RDSFRMSU43YTB3d1Z5NUVadEFVZlRCcG01VkVuQWlqS1pUN3NNekgtVHJOMFBab1F6N3dMMnpGaVFxNlRQcmpLTVM1d3d1TDJydGZnalgxdVFQWmVIbENkaXdxNWYyaS1kdUIwU2ktZm1JMlE1X0haMU1wQ0hxUm5NWmVoZDMwM2xCTkFpVzRRaW5uckVzMUZ5M1FueXF4dGItdTI0OHlGUUJuREVIMG8?oc=5",
-   "source": "ETV Bharat",
-   "region": "India",
-   "published": "2026-12-18T09:37:15+00:00",
-   "summary": "",
-   "topics": [
-    "Policy & regulation"
-   ]
-  },
-  {
-   "id": "a737fd296ac041ea",
-   "title": "Anganwadi Recruitment 2027 - Apply Online, Check Eligibility, Salary & Last Date",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBScE1iTjRQTUdXVWhkWHBaYjJ2b2x0TUYzNy1oRVp2dVlSaFhyRnNsdl95TEg1RVFmczJWZV9xNEJiXzBoMmpITkVGdFNfSFp3WEI5RDA3dWxPdDI1dy1uVUdzNXJEWGxMRG9GREtxMVZ4TnlDQXcxYmFB?oc=5",
-   "source": "Careers360",
-   "region": "India",
-   "published": "2026-12-18T09:36:23+00:00",
-   "summary": "",
-   "topics": [
-    "Careers & placements"
-   ]
-  },
-  {
-   "id": "2bda3e17a5b60f09",
-   "title": "South Korea eyes AI exports as foreign interest grows, deputy PM says",
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/south-korea-eyes-ai-exports-as-foreign-interest-grows-deputy-pm-says/articleshow/136846997.cms",
-   "source": "ET Education",
-   "region": "India",
-   "published": "2026-12-18T09:28:33+00:00",
-   "summary": "Seoul aims to become a global leader in AI and Bae, who is also science minister, said Middle Eastern countries were the most interested in its AI offerings, while it was also in talks with Central Asian countries.",
-   "topics": [
-    "Innovation & edtech"
-   ]
-  },
-  {
-   "id": "76ac284a3f6d17d8",
-   "title": "Staying power, soft power and studying overseas",
-   "url": "https://thepienews.com/staying-power-soft-power-and-studying-overseas/",
-   "source": "The PIE News",
-   "region": "Global",
-   "published": "2026-12-18T09:25:11+00:00",
-   "summary": "Closing the doors on international talent will mean less income and less influence, says Ángel Gurría-Quintana. The post Staying power, soft power and studying overseas appeared first on The PIE News .",
-   "topics": [
-    "Study abroad"
-   ]
-  },
-  {
-   "id": "01e840bbc0aa6028",
-   "title": "UGC Equity Regulations 2026: Supreme Court To Hear Application Questioning Appointment Of Review...",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSkFSRGtDMGd4U1Y5RHBldkhxQ3lWcXFTZ3NaOEJnUlBLcGp3X1BlNDFUenVHT3lHcHJFcXlZUGhzelpSRlV1Q1ZOb05WNWQ4NHJ0SXVLWnJmQjZRaVZ6X2FDMGJ2S1dLM24xeE9TdURZbDU3d0lNR1BHNGpHa0FhMkNUOG0zRDZJUG92VHpYeXRHX3Q4TEdHbWpYd1lqQ2FnbEdnTXpkbURJb3VZUDRwRFJEMFpudC1GUHEybVJndWFHWVBMNEFHMGJLeGN0M1RzY1RIMnVvNHJTV3VQ0gHiAUFVX3lxTFBvWHNKVmJCWjIxVW9rZGFoNHAtUGNYNzJsVHdzRE44UTNWVkpKdXBFTjNZUmdRdHBTaTNjQ0ptVENXQzM3SlZxOE40aTVaYzJzdTlHT045T1JHcE0tWEVzc2V0Tlg4TlJjOW1ic2xxbDJEa1VMYTNVcXExRWlKSnRYZ1NQQ3owTUg2UjRwVW1vRGVqdnJDWUlpcGo1elNfTjlpYVYyRWY5SG5rNS1KZHJzMERQXzBGRkhFZTduMjd0Yi1nUUN6Y2ZzcFlyZDFWZEF4RzBPLXUtQTkwVHRPVlVqeUE?oc=5",
-   "source": "LawBeat",
-   "region": "India",
-   "published": "2026-12-18T09:03:51+00:00",
-   "summary": "",
-   "topics": [
-    "Policy & regulation"
-   ]
-  },
-  {
-   "id": "0b2c994dd900ff0b",
-   "title": "Meet Shankargouda Patil, 27-year-old Karnataka man from a family dependent on daily-wage work who secured 11 government job selections but still dreams of becoming an IAS officer",
-   "url": "https://timesofindia.indiatimes.com/education/news/meet-shankargouda-patil-27-year-old-karnataka-man-from-a-family-dependent-on-daily-wage-work-who-secured-11-government-job-selections-but-still-dreams-of-becoming-an-ias-officer/articleshow/136844035.cms",
-   "source": "Times of India: Education",
-   "region": "India",
-   "published": "2026-12-18T09:02:21+00:00",
-   "summary": "A 27-year-old man from Karnataka's Koppal district has secured selection for 11 government posts across various departments but chosen to join only one. Shankargouda Andanagouda Patil, who has cleared the KAS preliminary examination twice, plans to continue preparing for the KAS and UPSC...",
-   "topics": [
-    "Policy & regulation",
-    "Careers & placements"
-   ]
-  },
-  {
-   "id": "bf0f6da1d450b9c5",
-   "title": "IIT Madras to host Defence Intelligence Summit 2027: What to expect",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTHFpa0RQRFVrZm82Rk4yUGFpMWVhSkR0cXJkOEplckFHcjQ2QUFIXy1HSGdOQTRkNDlGeWRrdXBUaUcyOEtKNDhVMHFCNUpFenBZbmRjT3FnSHVEdW85RWt0aVJRcjhrRFBxYS13aTQ4WlFhM18zbUhXSU0yaUlmdnhQclB1WVRJWmc?oc=5",
-   "source": "YourStory.com",
-   "region": "India",
-   "published": "2026-12-18T09:01:50+00:00",
-   "summary": "",
-   "topics": [
-    "General"
-   ]
-  },
-  {
-   "id": "69f609ddd2422c48",
-   "title": "Equity rules: UGC panel’s mandate challenged in SC by mothers of Payal Tadvi, Rohith Vemula",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSzdwSWQySXdCZ3A3SnJEVEVfR2lzbXliVDZvdUhWN1dSYkVnMWpZb3Jla3Q3YUpudFVsZDhPUk4zOS11ZWlzaHJZVEVZYU02UkhMZktJNDdRa0dseE1tRFNXcEo1Q1BfSGp3d2dqMUw2VzB3SXBZRDQ2TXh6SDBtRC01cHRaa2hDVDVzMzRUaTE2SGdyLTFOelFCYW5WVGxCYVZDRkJEVUdkaExFemt1OU1fQkpwVHVYT1VFd2NFdHh5cWcwNWfSAcsBQVVfeXFMTmFmak5sYW9Mb1lWcnVtc01MVWE0Y0p5ZzBmVXdMdEl5VGpHLTROR0ZJb3E0bDNEeDlnY0g2aXIxNzdZNm5NdG4zeklwTnVHU2d4OXJlbG4xdkdXMG5SLWIwTlZaeVlNWDZUVjVsVzAxcVgyMl9OSnZqZWNiYm5reGZFMkI2elcwX3lFY2U0VXhFeDFxRkF4U3V2RTBsSUc2Slp4dkRLcVRJamFVY0dVdDRrcDVfRFhBSTlFYzJzOWNXQTVqX09UUlEtazg?oc=5",
-   "source": "ThePrint",
-   "region": "India",
-   "published": "2026-12-18T08:58:56+00:00",
-   "summary": "",
-   "topics": [
-    "Policy & regulation"
-   ]
-  },
-  {
-   "id": "de8c34febec46b38",
-   "title": "US Senate backs crisis helpline on college IDs",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTE5HVnNjTEc1RWNjRndBVklEX21PQXRJM2RNcVNiY2loT01xZjE4QmhUakZJV0o0VnZWVzl5WWItSVI4TUQ3Z3pqcFh5VUdSdEJXUzJiQ3dIZlNCTVE3WkFVeGZVVWRUZnNjM3V6VTRQSnh3aHlBYUVsU1F3UXhTS0ZrcUFzaHVLbnVZc01fMEdjZFNK?oc=5",
-   "source": "New India Abroad",
-   "region": "India",
-   "published": "2026-12-18T08:51:16+00:00",
-   "summary": "",
-   "topics": [
-    "General"
-   ]
-  },
-  {
-   "id": "e0b57a5f59db91eb",
-   "title": "Maharashtra to convert 33% of government technical schools into women's ITIs to expand skill training and employment opportunities",
-   "url": "https://timesofindia.indiatimes.com/education/news/maharashtra-to-convert-33-of-government-technical-schools-into-womens-itis-to-expand-skill-training-and-employment-opportunities/articleshow/136845449.cms",
-   "source": "Times of India: Education",
-   "region": "India",
-   "published": "2026-12-18T08:48:12+00:00",
-   "summary": "The Maharashtra government plans to convert 33% of its 163 Government Technical Schools into women's Industrial Training Institutes to strengthen vocational education and employment prospects. The initiative will introduce women-centric technical courses, specialised training facilities, women...",
-   "topics": [
-    "Policy & regulation"
-   ]
-  },
-  {
-   "id": "c25a8924e9ff7981",
-   "title": "Caste discrimination: SC to hear in Jan fresh plea against UGC panels terms of reference",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV1QyRVBjNkZrVTNmU0RQN19Eemg1eFYtNHJGQkdSQTY0TDZDbWNlYTYzMDFaTkN2X0VHTmxKMzBsR0VvMXRBMVUteVFrZ05oSEJPemkwTHRlMFVwWk0xcFBaN2tBNElwd2NUS1BNXzBXcklIb0R5QUdmdTFxbnYtQWN3bW9BTGcwZk9LVGFnMWR4THBEcWR5bFlBOVotN2pxSF80N3F3QnlPQ3RYLWZaOVByLWFFMXFXb1BpMlI5MmRnRkZYdVI00gHLAUFVX3lxTE1nNk5MdmxXdml4aUZydVR6RFI0aWxzRU5uUTB1MGZUS0ZlcU9PVjJIQ3JnSnBCdGprNVZwTGVFNDhhZ19tUjJ3NkZsNUxMeUJuSHNONlo0VGZQODBOSE9RRjJGRGFIbG1mWDJ1cTdGTmNQLW1hZWIxSnlENDlXSUI5UXUzeWZ2ODNaeG9Oam5aenlJVGV5ejBsbUZLVV91dnBuX0ktV3hKUlRCdkY0T1F0QWpnYnlPTjFVOGwyOG05SHo4Ym5KOW93dVE0?oc=5",
-   "source": "The Tribune",
-   "region": "India",
-   "published": "2026-12-18T08:39:34+00:00",
-   "summary": "",
-   "topics": [
-    "Policy & regulation"
-   ]
-  },
-  {
-   "id": "33ed06001cc49afd",
-   "title": "OAVS Admit Card 2026 for CBT exam released at oav.edu.in, download link here",
-   "url": "https://www.hindustantimes.com/education/competitive-exams/oavs-admit-card-2026-for-cbt-exam-released-at-oav-edu-in-download-link-here-101797582690753.html",
-   "source": "Hindustan Times: Education",
-   "region": "India",
-   "published": "2026-12-18T08:36:43+00:00",
-   "summary": "OAVS Admit Card 2026 for CBT exam has been released. The direct link to download the hall ticket is given here.",
-   "topics": [
-    "General"
-   ]
-  },
-  {
-   "id": "b56272b791c6926a",
-   "title": "Nearly 90% Of Bihar Colleges Yet To Secure NAAC Accreditation, State Review Finds",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVWFHMFY4YTJtdkJOcmVKcktFa2RpREhtUmFkenFFbnZLeXhUSEp5bmVXWnVuaDRxSzZKYm9sdEhveklRVmFEdDlfenRhTF9PX2RoZVlBNk9nY1ZRVm9ZMV9lNnFiVUNoZmtoQWtBQWQ1NVJKT2FRNXIwTXlmWUl0NURiVFJVVy1TbTdvZ2l3WU9DeE5oTEVQWTVDWXVOazBYYTdZWEgyaTVpcW5xV1FCRWQxelNUWVZRX0hfcXVjQQ?oc=5",
-   "source": "BW Education",
-   "region": "India",
-   "published": "2026-12-18T08:31:05+00:00",
-   "summary": "",
-   "topics": [
-    "Policy & regulation"
-   ]
-  },
-  {
-   "id": "bb0845e07215f1c3",
-   "title": "Child rights panel calls for SOP in schools to curb drug abuse among students in Keralam",
-   "url": "https://www.hindustantimes.com/education/news/child-rights-panel-calls-for-sop-in-schools-to-curb-drug-abuse-among-students-in-keralam-101797582645578.html",
-   "source": "Hindustan Times: Education",
-   "region": "India",
-   "published": "2026-12-18T08:30:45+00:00",
-   "summary": "",
-   "topics": [
-    "General"
-   ]
-  },
-  {
-   "id": "fc80c24f70781b7d",
-   "title": "At Auburn, Professors See ‘Calculated and Coordinated’ Attacks on Shared Governance",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVNkZmpfbkdoYU1rRUU5N2EyX19sZUxmelRpNzUxLTNSUVhwbk1LNmFsVXoyQVJMRDNnYmRWZDZTRXBrcDNXemFpaFA2WVZqMjZKZkJCSmJ3X2M5VmEyTUFSZklUc3VzVXhiZzJfNlo4MHlMVlNpYUxTRE8yZmctcTlmc1JfaVpSYUMzZ29MU25xTU5SeUp5bEs4QkF2bml6NmwyekZobXduTlcxOFZxZFVoMk4?oc=5",
-   "source": "The Chronicle of Higher Education",
-   "region": "Global",
-   "published": "2026-12-18T08:29:07+00:00",
-   "summary": "",
-   "topics": [
-    "General"
-   ]
-  },
-  {
-   "id": "121835aa611b1a96",
-   "title": "Disappointing CLAT 2027 attempt, AIR 1 in AILET 2027: Meet Shridulla Amarnath",
-   "url": "https://indianexpress.com/article/education/ailet-2027-air-1-shridulla-amarnath-clat-2027-attempt-nlu-delhi-preparation-strategy-toppers-tip-11010982/",
-   "source": "Indian Express: Education",
-   "region": "India",
-   "published": "2026-12-18T08:21:31+00:00",
-   "summary": "",
-   "topics": [
-    "General"
-   ]
-  },
-  {
-   "id": "7adb028a3380db38",
-   "title": "CAT 2026 Final Answer Key Out: Over 90 objections; check what IIM Indore has accepted",
-   "url": "https://indianexpress.com/article/education/cat-2026-final-answer-key-out-iimcat-ac-in-steps-download-pdf-direct-link-11005100/",
-   "source": "Indian Express: Education",
-   "region": "India",
-   "published": "2026-12-18T08:12:31+00:00",
-   "summary": "",
-   "topics": [
-    "General"
-   ]
-  },
-  {
-   "id": "d8cf818f20a8112f",
-   "title": "Does GIM Goa have a separate CAT cutoff for PGDM-BDA?",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS054VHYwRXRhVXZ0UjVBeUhROFVJQnVYWkdDaWJ6RlNrQWozQmlsRXpoUE42RFAzaXZicVNYamhNTmtuSmYyOHBkRXN0eHRibEliMFRLRjFmMmF2ZlpPT0k5R3JTUUk2bjZMT0x0TDh3eVdVV1J5TEtySy1TVVk0NG83dURoNXpLR2VxZWozX2t3YWM?oc=5",
-   "source": "Shiksha Ask and Answer",
-   "region": "India",
-   "published": "2026-12-18T08:09:17+00:00",
-   "summary": "",
-   "topics": [
-    "General"
-   ]
-  },
-  {
-   "id": "2f7615a75a3c0e54",
-   "title": "JAC Class 10, 12 model question paper 2027 released at jac.jharkhand.gov.in: Check direct link to download here",
-   "url": "https://timesofindia.indiatimes.com/education/news/jac-class-10-12-model-question-paper-2027-released-at-jac-jharkhand-gov-in-check-direct-link-to-download-here/articleshow/136844165.cms",
-   "source": "Times of India: Education",
-   "region": "India",
-   "published": "2026-12-18T08:07:17+00:00",
-   "summary": "The Jharkhand Academic Council has released the Class 10 and Class 12 Model Question Papers 2027 for the upcoming board examinations. Prepared by JCERT in accordance with the revised syllabus, the subject-wise PDFs are available online. Students can download the papers to understand the...",
-   "topics": [
-    "General"
-   ]
-  },
-  {
-   "id": "9a0fcebac735caf8",
-   "title": "How to incorporate art therapy into any discipline",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWGxSekZxZHFFTm4xQlg3SVFBNV83Z1Z5M05SZU9ta2dITW00djRkZGpReGZwVXdyX19nNXlucFBhTFdvVGZYbjNPYzktMVRXdVdhWEVIdGV0bF95T0tuQ3NSUGk0V0hXTG9UcmFNSy01VnY2ZHBPdWVOWEVld2V4RFNqRE9HSy1fc2RGaG9LQQ?oc=5",
-   "source": "Times Higher Education",
-   "region": "Global",
-   "published": "2026-12-18T08:00:00+00:00",
-   "summary": "",
-   "topics": [
-    "General"
-   ]
-  },
-  {
-   "id": "743b9fe936d04aae",
-   "title": "Years of investments in research culture ‘at risk from cuts’",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb2F4S0R3OG9SSzRoZzBGWlBDV3hqWHRaazk3Q3Z5T29WWjJCNWtnd2MtLWE2Z1RXU05RWHU1bnJHQWZySXozd21qY0plbTlpWXRkeHA0aDlRSm9hUmRna1pGWkJIdDBEWk5RaEhyc3pwRzFqekVoRVVabFJqTnFvWm4tSFhOTXJDSldscmtQYw?oc=5",
-   "source": "Times Higher Education",
-   "region": "Global",
-   "published": "2026-12-18T08:00:00+00:00",
-   "summary": "",
-   "topics": [
-    "Research"
-   ]
-  },
-  {
-   "id": "18b46ec0da770c81",
-   "title": "India-Canada relations thaw but visas remain a sticking point",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeEEybmZlRVFLelVBNllIU2l2bTlDck1uOFNCMFEwbUdMY01NTWtvM3R6LXFTaU9mOFcwRjRMWU94VnlLa3d6Sl9tMUV6MGxTM0FMd0ZkdGE2UTdWY01GYnYydWN1TFdSVW9hbHpTdUU5UlVwN0UtUmNTN3BpRUxMTE1wUWZzU0wyd2RkbHAyRFhaY1NnSjFxazFVS2hXQQ?oc=5",
-   "source": "Times Higher Education",
-   "region": "India",
-   "published": "2026-12-18T08:00:00+00:00",
-   "summary": "",
-   "topics": [
-    "Study abroad"
-   ]
-  },
-  {
-   "id": "b1b5a95548705fd1",
-   "title": "What managers can do to support autistic higher education staff",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMk9MTk90STRFQkNyZ3BmNVJmeU5NcWxYbl9DR1Q3aUZPSWoweWlwYlNHeGdOWlQ0WmtGdlMxU21JMWtBYzhSdGZPWGNKX0taMzFOQzlSNDgxTUlFQ0hHQ1pJUEhLWlBmaHdrYnMtS0ZDNDM1dUZUSEFoSnFWSm5IUEFYRmNnemNjRUVIV1I1RW1VOHk5YUFoVVNCXzBjM29SaXF6Zk5Xdw?oc=5",
-   "source": "Times Higher Education",
-   "region": "Global",
-   "published": "2026-12-18T08:00:00+00:00",
-   "summary": "",
-   "topics": [
-    "General"
-   ]
-  },
-  {
-   "id": "7ea78a3eadcb500c",
-   "title": "Lovely Professional University opens LPUNEST Study Grant 2027 Scholarship to study at IITs, NITs, IIMs and AIIMS",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPNFphSV9WVHI1MnJhLXFOU1U5ektXdzdhb2pCMktEcktpaG5xVTNGTjBPaVpyaWtOWDNYcWlzOVpkOUp5NzVST2tsTXJNTThkZjdpekhqVWVDZVFGMjgwNzlWdVhTZGZNcGp0bURLYWNjRG5EYTNXUFNSeXQ0aTJreUttYXhCUThobnVxcVNZQU93VnBIeXhHc0k1WWRkeHJMeEJxNUpaXzFMSzNOM09Nd2JDWHBEZFBYYXJQTzV1Q2dsX2Zfb0FQN2duVnpiOW5OY3g4TW9PSnNnNVlhaWJLNXJYaVo3OUxodEJ6MFRZQzRGR0Y4SkRqNTl1MlhFQ3VvZUHSAYcCQVVfeXFMTXJXa3F3bHR0TjdTZExudkw0U1lrOElUamM1VXN0aFphQkZtWEtNdVJNYnkzRVlZdDVqdlFqS1g2V2ZwNl9xVkhGMjlVWDRwbHJweFZmTWdTbWhacUNwNGVDN3g5d3pHazEtb1FJTU1wWEN0Ry0zZVJsZzhDaVJGYnBiYXlxRk5fUnpCZ3VuU2NPUXdaYTB3YUxiRW9ZU2NMT0FnQlVXRjF4bFg5eGpoUDE2YjYxT0F2cWl2SWY3RG9fQ1hqRHZLS0pkRUZkbEUwM002VXdPSl9QcmludjRWdXpUaklGNUVnTmlIV0YxVWEzZUk5MUxjRkU3bnljLUF3RjRzUmdLRXc?oc=5",
-   "source": "Education Times",
-   "region": "India",
-   "published": "2026-12-18T08:00:00+00:00",
-   "summary": "",
-   "topics": [
-    "Pricing & funding",
-    "Research"
-   ]
-  },
-  {
-   "id": "dcbb5887ee3a9396",
-   "title": "CHE PhD Studentship Opportunity 2027/28 | Centre for Health Economics",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zdXVYNUI2N0JhQTlKYUNvUkNBR0NSTGEtRjl0eXI1VVBUb0Rnc01IWlVzaW1uMmZveExzdXNndkd4UzRKVWtFd2VMZTkyOVNqR0otRGxMaUtuLVFpLXYwZmlzdEpoRnYwaHVueXBCdllmcVA4SGthN1Zn?oc=5",
-   "source": "University of York",
-   "region": "India",
-   "published": "2026-12-18T08:00:00+00:00",
-   "summary": "",
-   "topics": [
-    "Programmes"
-   ]
-  },
-  {
-   "id": "0bb0a8652c2bbe1f",
-   "title": "CLAT Seats 2027 - Seat Matrix and Categories of Reservation",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JMkxhWWZncXUzSmROODFPNGI5TjJPSlNBTDJiVmxhVWF5cko3VHEzclVyRGNRN0lOd2lraEJ1UlBLaV8tdTVFdFhOcUxpSGFTdDgwUDBFVGRCQQ?oc=5",
-   "source": "Careers360",
-   "region": "India",
-   "published": "2026-12-18T08:00:00+00:00",
-   "summary": "",
-   "topics": [
-    "General"
-   ]
-  },
-  {
-   "id": "4c128bb8dbaffac4",
-   "title": "London South Bank settles dispute over ‘two-tier workforce’ claims",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOGctZWhhVkVQUkc1cF9sVFRBRHpXcldSaUt2UTJfSFgxN1NUSzhOd3J4cDZ6eHRfc2RYTFZCcV9YbGljc0ZCRzFpNF9DTEdzT1lfX3dQbWdDemQyOXpnUU5ZaXNHMVItNXNyNmdPQUFCQV8zYk4wUnBFdmZITVJGUmROckNXMjRXaVltcFc3UFY0SVQzSHZqQ3pvNUNxYUFQYWdzQ2hlakxvQQ?oc=5",
-   "source": "Times Higher Education",
-   "region": "Global",
-   "published": "2026-12-18T08:00:00+00:00",
-   "summary": "",
-   "topics": [
-    "General"
-   ]
-  },
-  {
-   "id": "312e170ad1297af0",
-   "title": "Largest Colleges and Universities in the U.S.",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeUc0dHQ2SHhZc1Q5OFVWanp6dUdTTlFfMWRnc2lKMGQ1ZVBUZGQ1ak5ZV2x2OW03cFJGelczLU9hWC1rRjItQk5ZZ1hVMjBvQ3RJdkxzVmhaTHFGYjdtTjJ6ejNzU2U1WXJVdmFxdDlGeWRNcDN4elJKM0lOWnh4cE1xVmFZVzJ3SmxmWkhB?oc=5",
-   "source": "BestColleges",
-   "region": "Global",
-   "published": "2026-12-18T08:00:00+00:00",
-   "summary": "",
-   "topics": [
-    "General"
-   ]
-  },
-  {
-   "id": "a84e2741fb0a9dd8",
-   "title": "What Is Columbia University Known For?",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qSVJ5RHRGcExMakdyN1k0NWVnVU9kT2lDWU84d2VvTDJ3aXJKdlFjUlJzSkNWbHlyeE5SajVDbWR5MElmMG9jdG5Fb0MtWkxXbEE0NVF1RFZRcE1uSDJrSlJiMVIwajRiQlFpckpRaWxMTDR2TFBuZFlBSms?oc=5",
-   "source": "BestColleges",
-   "region": "Global",
-   "published": "2026-12-18T08:00:00+00:00",
-   "summary": "",
-   "topics": [
-    "General"
-   ]
-  },
-  {
-   "id": "b5102601f09b9516",
-   "title": "Top Cheapest CRNA Schools for 2027",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BQXBOVDBsVm5yQ25ad1V1Qi11R05VTE1CQl9zQ1V1YWxTemRJSVNteW10TnNSUi1TOVFSeW9faUt5dzRMM1hDZFFGUWZnMlF4Y3AtSkI2UWpVeWczd293?oc=5",
-   "source": "Nurse.org",
-   "region": "Global",
-   "published": "2026-12-18T08:00:00+00:00",
-   "summary": "",
-   "topics": [
-    "General"
-   ]
-  },
-  {
-   "id": "7f5e1e6ea032d534",
-   "title": "A Professor Discusses the AI Agent That Passed Her Class",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSUFFVE9TQ0FiLW14MUVhblEtY1c3ZXg5aWpDVTBHYjRfWlF1STJZb0h6WVNsdzZJYWowdUlYOW9VbE5EdFZiZHVOTHJyajVEVlNOVFIwbkRlTnA1cURWZzRuQlE0UW5Gb2dMR0pSdGRrWkZGMVZ3cmpOWDhSX2w0WGZWMmxoMmhrV0lWd0xRTkh1Yi1OUy0tUzZnOU9WVmpVUUNGYkVfSjlIYU9BaDRuX3IzbWJpcDdQU1ZLMHROLVB2Y2FX?oc=5",
-   "source": "Inside Higher Ed",
-   "region": "Global",
-   "published": "2026-12-18T08:00:00+00:00",
-   "summary": "",
-   "topics": [
-    "Innovation & edtech"
-   ]
-  },
-  {
-   "id": "2446f6a796689912",
-   "title": "AI and academic labour: more work for Mentor?",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbjduTGlOMWhQT0d0MHc5blZZOElMdERBbnJsOVljd1ZfN3EwZ3RPekFZdEFGN1dGRk5oUmRZcVRlX09TbTM3VV9pYTlSWkpIcUI4Xy1jSVh5cUVTY2tQZG1uTjRJMDdGdmFlanBaZHJyQ2lHSGJ3c3hXS1RRS2wtMklvMFZfcGtFS3F1SQ?oc=5",
-   "source": "Times Higher Education",
-   "region": "Global",
-   "published": "2026-12-18T08:00:00+00:00",
-   "summary": "",
-   "topics": [
-    "Innovation & edtech"
-   ]
-  },
-  {
-   "id": "8020e3adb3c4adc0",
-   "title": "Student numbers: In short",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rQXNWcmxVLVEza3ZEcmpIN0VvSjBsTUVRQTl0WVcxRXJJbFVoVUFRS295eWM0MVVmTlZ5S2N0b193eTZFbUNNajdNdVFTdVpXNGhnYm5FWmZuVUlzeHhiMlNlUGJ6ZGNWQ0puRmdVcm5vUjVF?oc=5",
-   "source": "The House of Commons Library",
-   "region": "Global",
-   "published": "2026-12-18T08:00:00+00:00",
-   "summary": "",
-   "topics": [
-    "General"
-   ]
-  },
-  {
-   "id": "287346c84568b4cc",
-   "title": "US senators introduce bill to permanently protect OPT programme, allow F-1 international students to pursu",
-   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQckgwTmpOTVpaM0FiUl9LaC1faVpibFVxRTFQSVQ3cFJYZXhMT2RoN01BdFNERnBTdjU1Z3FSdmF5eVFqMU5mWUxva2ZEQk9ZRmRJamo2alIyTWxsNFFURllZSU9qZHl1YnZzXy1oMXlzUFRnT205TTQ4dzduVGQyZ19pNUJZS1pnSWNIM3NZSTlid1RCckJQbGpPR2lWMmE5RlBLQVNGdElfSmh2TU5ERVpaWVNkS2swSlJENERidy1uQk9xZ2RiMVFFRTVLbEc4RzlhWDN4aXpmUUNjbXpKeEM4di1Ta3lXa0hXOU5zLUZkS2w3R1c5RlJDbGNfTm9TZDJLeE1mMHBBQjRael8zck1yY1B5YnVKcDJwWE1SdnpCbkxlUkh1cTZsSkQ2X0pGc1dF0gG4AkFVX3lxTFBoQ3NqbXVNelFrVTZaMmZ3VE5vY3BTYzJCT3FxVDhJSWQ3RUlNTlZraGtLZ1JfaDZmUGhCeEctRFoyQktfRm5Qak9Cb0M1ajd3YkpOeGJkZ3hWSDNUbDBFb2luOV82anVJUjlGZHlCM3BUclR1QUhpbndlM05xeWNRY242bEdvTThVa0xSZU10UHZSTjhzdkNqWmREWFRXeWhURUdBN1RhZjl1TEtGT3BaMUlrUVY4TUVWcFhkRURDMVFaSVZLbUV0bG5CYzMyZVdXdWhiaGdSUlZZTlhhRFpOQURSa2ZKYjdNcmFwbVQzZEtOcS1RajFOUktEUl9JdUNrMlJROG9PNnVZU3pfeXdSUnJ2cWYyc1pnVkUxeGh4dGpvSDJIdlFWNTNESTZkdUxzZmNzRUtTeg?oc=5",
-   "source": "The Economic Times",
-   "region": "Global",
-   "published": "2026-12-18T08:00:00+00:00",
-   "summary": "",
-   "topics": [
-    "Programmes",
-    "Policy & regulation",
-    "Study abroad"
    ]
   }
  ]
